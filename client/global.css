@@ -141,7 +141,19 @@
   input,
   textarea,
   select {
-    @apply focus:outline-none focus:ring-2 focus:ring-accent focus:ring-offset-1;
+    /* Use plain CSS so we don't depend on custom Tailwind utilities at build time */
+    outline: none;
+    box-shadow: 0 0 0 2px transparent;
+  }
+
+  input:focus,
+  textarea:focus,
+  select:focus {
+    outline: none;
+    /* Match Tailwind's ring behavior using the accent color variable */
+    box-shadow:
+      0 0 0 2px hsl(var(--accent)),
+      0 0 0 3px hsl(var(--background));
   }
 
   /* Improve keyboard focus visibility for all elements */
@@ -150,7 +162,19 @@
   [role="button"],
   [role="menuitem"],
   [role="tab"] {
-    @apply focus:outline-none focus:ring-2 focus:ring-accent focus:ring-offset-1 rounded;
+    border-radius: 0.25rem;
+    outline: none;
+  }
+
+  button:focus-visible,
+  a:focus-visible,
+  [role="button"]:focus-visible,
+  [role="menuitem"]:focus-visible,
+  [role="tab"]:focus-visible {
+    outline: none;
+    box-shadow:
+      0 0 0 2px hsl(var(--accent)),
+      0 0 0 3px hsl(var(--background));
   }
 }
 
