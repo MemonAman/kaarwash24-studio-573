@@ -1,4 +1,6 @@
 {
+  "framework": "vite",
+  "installCommand": "pnpm install",
   "buildCommand": "pnpm build",
   "outputDirectory": "dist/spa",
   "devCommand": "pnpm dev",
