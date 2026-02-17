@@ -4,6 +4,11 @@ import { ChevronDown, Droplet, Sparkles, Shield, Star, Zap, Eye, X, Instagram, F
 import { motion } from "framer-motion";
 import Header from "@/components/Header";
 import { AnimatedCard, AnimatedButton } from "@/components/animated";
+import GsapGridBackground from "@/components/GsapGridBackground";
+import GsapGalleryBackground from "@/components/GsapGalleryBackground";
+import GsapWhyChooseBackground from "@/components/GsapWhyChooseBackground";
+import GsapFaqBackground from "@/components/GsapFaqBackground";
+import GsapServicesHeroBackground from "@/components/GsapServicesHeroBackground";
 
 function CarouselGallery() {
   const [isHovered, setIsHovered] = useState(false);
@@ -559,6 +564,7 @@ export default function Services() {
 
       {/* Hero Section */}
       <section className="pt-32 pb-16 md:pb-24 bg-gradient-to-br from-primary/5 via-accent/3 to-white relative overflow-hidden">
+        <GsapServicesHeroBackground />
         <motion.div
           className="absolute top-20 right-0 w-96 h-96 bg-accent/10 rounded-full blur-3xl"
           animate={{ y: [0, 30, 0] }}
@@ -654,12 +660,17 @@ export default function Services() {
           {serviceCategories.map((category, idx) => (
             <motion.div
               key={idx}
-              className="mb-20"
+              className="mb-20 relative"
               initial={{ opacity: 0, y: 30 }}
               whileInView={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.6, delay: idx * 0.15 }}
               viewport={{ once: false, amount: 0.2 }}
             >
+              {/* Animated Background for this specific service category - Always Visible */}
+              <div className="absolute inset-x-0 -top-10 -bottom-10 -z-10 rounded-[3rem] overflow-hidden opacity-100 bg-white/50 backdrop-blur-sm shadow-sm border border-slate-100">
+                <GsapGridBackground className="opacity-100" />
+              </div>
+
               {/* Category Header */}
               <motion.div
                 className={`mb-10 p-8 rounded-2xl bg-gradient-to-r ${category.colorGradient} border-2 ${category.borderColor} relative overflow-hidden group shadow-lg hover:shadow-2xl transition-all cursor-pointer`}
@@ -883,11 +894,10 @@ export default function Services() {
                     ].map((plan, idx) => (
                       <motion.tr
                         key={idx}
-                        className={`transition-all duration-300 group cursor-pointer relative ${
-                          plan.isPopular
-                            ? "bg-pink-100/80 border-l-4 border-l-pink-500 shadow-lg"
-                            : "bg-white hover:bg-pink-50/50 border-l-4 border-l-transparent"
-                        } border-b border-gray-200`}
+                        className={`transition-all duration-300 group cursor-pointer relative ${plan.isPopular
+                          ? "bg-pink-100/80 border-l-4 border-l-pink-500 shadow-lg"
+                          : "bg-white hover:bg-pink-50/50 border-l-4 border-l-transparent"
+                          } border-b border-gray-200`}
                         initial={{ opacity: 0, y: 20, x: -30 }}
                         whileInView={{ opacity: 1, y: 0, x: 0 }}
                         transition={{ duration: 0.5, delay: 0.3 + idx * 0.12 }}
@@ -951,8 +961,9 @@ export default function Services() {
       </section>
 
       {/* Our Gallery Section */}
-      <section id="gallery" className="section-padding bg-gradient-to-b from-white via-teal-50/20 to-cyan-50/20 perspective">
-        <div className="section-container">
+      <section id="gallery" className="section-padding bg-gradient-to-b from-white via-teal-50/20 to-cyan-50/20 perspective relative overflow-hidden">
+        <GsapGalleryBackground />
+        <div className="section-container relative z-10">
           {/* Decorative Top Elements */}
           <motion.div
             className="flex justify-center gap-2 mb-4"
@@ -1215,8 +1226,10 @@ export default function Services() {
       </section>
 
       {/* Why Our Services */}
-      <section id="why-services" className="section-padding bg-gradient-to-b from-indigo-50/40 via-white to-orange-50/30">
-        <div className="section-container">
+      {/* Why Our Services */}
+      <section id="why-services" className="section-padding bg-gradient-to-b from-indigo-50/40 via-white to-orange-50/30 relative overflow-hidden">
+        <GsapWhyChooseBackground />
+        <div className="section-container relative z-10">
           <motion.div
             className="text-center mb-16"
             initial={{ opacity: 0, y: 20 }}
@@ -1318,8 +1331,9 @@ export default function Services() {
       </section>
 
       {/* FAQs */}
-      <section id="faqs" className="section-padding bg-gradient-to-b from-orange-50/30 via-white to-indigo-50/30">
-        <div className="section-container">
+      <section id="faqs" className="section-padding bg-gradient-to-b from-orange-50/30 via-white to-indigo-50/30 relative overflow-hidden">
+        <GsapFaqBackground />
+        <div className="section-container relative z-10">
           <motion.div
             className="text-center mb-16"
             initial={{ opacity: 0, y: 20 }}

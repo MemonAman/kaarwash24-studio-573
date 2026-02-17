@@ -4,6 +4,15 @@ import { TrendingUp, Target, Zap, Users, User, Layers, BarChart3, Instagram, Fac
 import { motion } from "framer-motion";
 import Header from "@/components/Header";
 import { AnimatedCard, AnimatedIconHover } from "@/components/animated";
+import GsapFranchiseHeroBackground from "@/components/GsapFranchiseHeroBackground";
+import GsapSmartInvestmentBackground from "@/components/GsapSmartInvestmentBackground";
+import GsapSupplyChainBackground from "@/components/GsapSupplyChainBackground";
+import GsapInvestmentBackground from "@/components/GsapInvestmentBackground";
+import GsapRevenueBackground from "@/components/GsapRevenueBackground";
+import GsapLocationBackground from "@/components/GsapLocationBackground";
+import GsapTechnologyBackground from "@/components/GsapTechnologyBackground";
+import GsapMarketingBackground from "@/components/GsapMarketingBackground";
+import GsapPartnershipBackground from "@/components/GsapPartnershipBackground";
 import WordFlickAnimation from "@/components/WordFlickAnimation";
 
 export default function Franchise() {
@@ -80,7 +89,8 @@ Please provide more details about the partnership program. Thank you!`;
       <Header />
 
       {/* Hero Section */}
-      <section className="w-full pt-20 sm:pt-28 md:pt-32 pb-12 sm:pb-16 md:pb-24 bg-gradient-to-b from-primary/5 to-white">
+      <section className="w-full pt-20 sm:pt-28 md:pt-32 pb-12 sm:pb-16 md:pb-24 bg-gradient-to-b from-primary/5 to-white relative overflow-hidden">
+        <GsapFranchiseHeroBackground className="opacity-80" />
         <div className="section-container">
           <motion.div
             className="max-w-3xl mx-auto text-center space-y-4 sm:space-y-6"
@@ -151,7 +161,8 @@ Please provide more details about the partnership program. Thank you!`;
       </section>
 
       {/* Why Kaarwash24 */}
-      <section className="w-full py-12 sm:py-16 md:py-24 lg:py-32 relative">
+      <section className="w-full py-12 sm:py-16 md:py-24 lg:py-32 relative overflow-hidden">
+        <GsapSmartInvestmentBackground className="opacity-80" />
         {/* Decorative background elements */}
         <motion.div
           className="absolute top-10 left-10 w-40 h-40 bg-accent/10 rounded-full blur-3xl opacity-50"
@@ -414,10 +425,11 @@ Please provide more details about the partnership program. Thank you!`;
       </section>
 
       {/* FOCO Model */}
-      <section className="w-full py-12 sm:py-16 md:py-24 lg:py-32 bg-primary/5">
+      <section className="w-full py-12 sm:py-16 md:py-24 lg:py-32 bg-primary/5 relative overflow-hidden">
+        <GsapSupplyChainBackground className="opacity-70" />
         <div className="section-container">
           <motion.div
-            className="max-w-3xl mx-auto text-center"
+            className="max-w-3xl mx-auto text-center relative z-10"
             initial={{ opacity: 0, y: 30 }}
             whileInView={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.7 }}
@@ -669,7 +681,8 @@ Please provide more details about the partnership program. Thank you!`;
       </section>
 
       {/* Investment Breakdown */}
-      <section className="w-full py-12 sm:py-16 md:py-24 lg:py-32">
+      <section className="w-full py-12 sm:py-16 md:py-24 lg:py-32 relative overflow-hidden">
+        <GsapInvestmentBackground className="opacity-80" />
         <div className="section-container">
           <motion.div
             className="max-w-5xl mx-auto text-center mb-10 sm:mb-14 md:mb-16 px-2"
@@ -797,7 +810,8 @@ Please provide more details about the partnership program. Thank you!`;
       </section>
 
       {/* Revenue & Profitability */}
-      <section className="w-full py-12 sm:py-16 md:py-24 lg:py-32 bg-gradient-to-br from-white via-accent/2 to-white">
+      <section className="w-full py-12 sm:py-16 md:py-24 lg:py-32 bg-gradient-to-br from-white via-accent/2 to-white relative overflow-hidden">
+        <GsapRevenueBackground className="opacity-60" />
         <div className="section-container">
           <motion.div
             className="max-w-4xl mx-auto text-center mb-16 sm:mb-20 md:mb-24 px-2"
@@ -1045,7 +1059,8 @@ Please provide more details about the partnership program. Thank you!`;
       </section>
 
       {/* Site Selection & Blueprint Section */}
-      <section className="w-full py-12 sm:py-16 md:py-24 lg:py-32 bg-gradient-to-br from-accent/5 via-white to-primary/3">
+      <section className="w-full py-12 sm:py-16 md:py-24 lg:py-32 bg-gradient-to-br from-accent/5 via-white to-primary/3 relative overflow-hidden">
+        <GsapLocationBackground className="opacity-70" />
         <div className="section-container">
           <motion.div
             className="max-w-5xl mx-auto px-2 sm:px-0 space-y-10 sm:space-y-12"
@@ -1253,9 +1268,9 @@ Please provide more details about the partnership program. Thank you!`;
         </div>
       </section>
 
-      {/* Technology & Products Section */}
-      <section className="w-full py-12 sm:py-16 md:py-24 lg:py-32 bg-gradient-to-br from-blue-50/40 via-white to-cyan-50/30">
-        <div className="section-container">
+      <section className="w-full py-12 sm:py-16 md:py-24 lg:py-32 bg-gradient-to-br from-blue-50/40 via-white to-cyan-50/30 relative overflow-hidden">
+        <GsapTechnologyBackground className="opacity-80" />
+        <div className="section-container relative z-10">
           {/* Header */}
           <motion.div
             className="text-center mb-10 sm:mb-14 md:mb-16 space-y-4 px-2 sm:px-0"
@@ -1477,14 +1492,15 @@ Please provide more details about the partnership program. Thank you!`;
 
           {/* Marketing & Traffic Section */}
           <motion.div
-            className="mt-16 space-y-8"
+            className="mt-16 space-y-8 relative overflow-hidden py-12 px-4 rounded-3xl bg-gradient-to-br from-orange-50/30 via-white to-red-50/10"
             initial={{ opacity: 0, y: 30 }}
             whileInView={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.7, delay: 0.1 }}
             viewport={{ once: false, amount: 0.3 }}
           >
+            <GsapMarketingBackground className="opacity-80" />
             {/* Section Header */}
-            <div className="text-center space-y-4">
+            <div className="text-center space-y-4 relative z-10">
               <motion.h3
                 className="text-primary text-2xl md:text-3xl font-black"
                 initial={{ opacity: 0, y: 20 }}
@@ -1658,7 +1674,8 @@ Please provide more details about the partnership program. Thank you!`;
       </section>
 
       {/* Become a Partner Section */}
-      <section className="w-full py-12 sm:py-16 md:py-24 lg:py-32 bg-gradient-to-b from-white via-accent/5 to-white">
+      <section className="w-full py-12 sm:py-16 md:py-24 lg:py-32 bg-gradient-to-b from-white via-accent/5 to-white relative overflow-hidden">
+        <GsapPartnershipBackground className="opacity-60" />
         <div className="section-container">
           <motion.div
             className="max-w-5xl mx-auto px-2 sm:px-0"

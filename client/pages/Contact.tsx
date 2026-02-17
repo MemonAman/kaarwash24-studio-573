@@ -4,6 +4,9 @@ import { Phone, Mail, MapPin, Clock, MessageCircle, CheckCircle, Instagram, Face
 import { motion } from "framer-motion";
 import Header from "@/components/Header";
 import { AnimatedCard, AnimatedIconHover } from "@/components/animated";
+import GsapContactHeroBackground from "@/components/GsapContactHeroBackground";
+import GsapCommunicationBackground from "@/components/GsapCommunicationBackground";
+import GsapLocationTimeBackground from "@/components/GsapLocationTimeBackground";
 
 export default function Contact() {
   const [formData, setFormData] = useState({
@@ -94,6 +97,7 @@ Please confirm availability.`;
 
       {/* Hero Section */}
       <section className="pt-32 pb-16 md:pb-24 bg-gradient-to-br from-primary via-primary/95 to-primary/90 relative overflow-hidden">
+        <GsapContactHeroBackground className="opacity-60" />
         {/* Animated background elements */}
         <motion.div
           className="absolute top-10 right-10 w-80 h-80 bg-accent/15 rounded-full blur-3xl"
@@ -242,7 +246,8 @@ Please confirm availability.`;
       </section>
 
       {/* Direct Contact Details Section */}
-      <section className="section-padding bg-gradient-to-br from-white via-accent/2 to-white">
+      <section className="section-padding bg-gradient-to-br from-white via-accent/2 to-white relative overflow-hidden">
+        <GsapCommunicationBackground className="opacity-50" />
         <div className="section-container">
           <motion.div
             className="text-center mb-12 sm:mb-16"
@@ -590,7 +595,8 @@ Please confirm availability.`;
       </section>
 
       {/* Map & Hours Section */}
-      <section className="section-padding bg-gradient-to-b from-white via-primary/5 to-accent/10">
+      <section className="section-padding bg-gradient-to-b from-white via-primary/5 to-accent/10 relative overflow-hidden">
+        <GsapLocationTimeBackground className="opacity-60" />
         <div className="section-container">
           <motion.div
             className="text-center mb-16"
@@ -620,7 +626,7 @@ Please confirm availability.`;
               whileHover={{ borderColor: "rgba(0, 167, 157, 0.6)" }}
             >
               <motion.iframe
-                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3671.5046365535854!2d72.4891!3d23.0330!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x395e84c70e7f7f7f%3A0x7f7f7f7f7f7f7f7f!2sGota%2C%20Ahmedabad%2C%20Gujarat!5e0!3m2!1sen!2sin!4v1234567890"
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3670.3533866416045!2d72.52481001496883!3d23.08419698492211!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x395e83362678564b%3A0xe744e45d81423871!2sGota%2C%20Ahmedabad%2C%20Gujarat!5e0!3m2!1sen!2sin!4v1645091234567"
                 width="100%"
                 height="350"
                 style={{ border: 0 }}
@@ -751,7 +757,7 @@ Please confirm availability.`;
                   </motion.a>
 
                   <motion.a
-                    href="https://wa.me/"
+                    href="https://wa.me/917480011800"
                     className="relative overflow-hidden block w-full py-3 bg-white/20 text-accent-foreground font-bold rounded-lg text-center border-2 border-white hover:bg-white/30 transition-all btn-hover-effect"
                     whileHover={{ scale: 1.05 }}
                     whileTap={{ scale: 0.95 }}

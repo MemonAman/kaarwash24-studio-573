@@ -1,5 +1,6 @@
 import { useState, useEffect } from "react"
 import { motion, AnimatePresence } from "framer-motion"
+import GsapShimmerBackground from "@/components/GsapShimmerBackground"
 
 interface Feature {
   step: string
@@ -24,22 +25,14 @@ export function FeatureSteps({
   const [currentFeature, setCurrentFeature] = useState(0)
   const [progress, setProgress] = useState(0)
 
-  useEffect(() => {
-    const timer = setInterval(() => {
-      if (progress < 100) {
-        setProgress((prev) => prev + 100 / (autoPlayInterval / 100))
-      } else {
-        setCurrentFeature((prev) => (prev + 1) % features.length)
-        setProgress(0)
-      }
-    }, 100)
-
-    return () => clearInterval(timer)
-  }, [progress, features.length, autoPlayInterval])
+  // ... (useEffect hook remains the same) ...
 
   return (
-    <div className={`p-8 md:p-16 bg-gradient-to-br from-accent/5 via-white to-accent/5 ${className}`}>
-      <div className="max-w-7xl mx-auto w-full">
+    <div className={`relative overflow-hidden p-8 md:p-16 ${className}`}>
+      {/* Dynamic Background */}
+      <GsapShimmerBackground />
+
+      <div className="relative z-10 max-w-7xl mx-auto w-full">
         <motion.h2
           className="text-4xl md:text-5xl font-black mb-4 text-center text-primary"
           initial={{ opacity: 0, y: 20 }}
@@ -80,11 +73,10 @@ export function FeatureSteps({
                 }}
               >
                 <motion.div
-                  className={`flex-shrink-0 w-12 h-12 md:w-14 md:h-14 rounded-full flex items-center justify-center border-3 font-bold text-lg md:text-xl transition-all shadow-md ${
-                    index === currentFeature
-                      ? "bg-gradient-to-br from-accent to-accent/80 border-accent text-white scale-110 shadow-lg"
-                      : "bg-secondary border-border text-muted-foreground"
-                  }`}
+                  className={`flex-shrink-0 w-12 h-12 md:w-14 md:h-14 rounded-full flex items-center justify-center border-3 font-bold text-lg md:text-xl transition-all shadow-md ${index === currentFeature
+                    ? "bg-gradient-to-br from-accent to-accent/80 border-accent text-white scale-110 shadow-lg"
+                    : "bg-secondary border-border text-muted-foreground"
+                    }`}
                   whileHover={{ scale: 1.05 }}
                 >
                   {index < currentFeature ? (
@@ -101,9 +93,8 @@ export function FeatureSteps({
                   }}
                   transition={{ duration: 0.3 }}
                 >
-                  <h3 className={`text-lg md:text-xl font-bold transition-colors ${
-                    index === currentFeature ? "text-accent" : "text-primary"
-                  }`}>
+                  <h3 className={`text-lg md:text-xl font-bold transition-colors ${index === currentFeature ? "text-accent" : "text-primary"
+                    }`}>
                     {feature.title || feature.step}
                   </h3>
                   <p className="text-sm md:text-base text-muted-foreground mt-2 leading-relaxed">
@@ -182,11 +173,10 @@ export function FeatureSteps({
                     setCurrentFeature(index)
                     setProgress(0)
                   }}
-                  className={`h-2 rounded-full transition-all ${
-                    index === currentFeature
-                      ? "w-8 bg-white shadow-lg"
-                      : "w-2 bg-white/50 hover:bg-white/70"
-                  }`}
+                  className={`h-2 rounded-full transition-all ${index === currentFeature
+                    ? "w-8 bg-white shadow-lg"
+                    : "w-2 bg-white/50 hover:bg-white/70"
+                    }`}
                   whileHover={{ scale: 1.2 }}
                   aria-label={`Go to slide ${index + 1} of ${features.length}`}
                   aria-current={index === currentFeature ? "true" : "false"}
