@@ -89,19 +89,21 @@ Please provide more details about the partnership program. Thank you!`;
       <Header />
 
       {/* Hero Section */}
-      <section className="w-full pt-20 sm:pt-28 md:pt-32 pb-12 sm:pb-16 md:pb-24 bg-gradient-to-b from-primary/5 to-white relative overflow-hidden">
-        <GsapFranchiseHeroBackground className="opacity-80" />
+      <section className="w-full pt-20 sm:pt-28 md:pt-32 pb-12 sm:pb-16 md:pb-24 relative overflow-hidden">
+        <GsapFranchiseHeroBackground className="" />
         <div className="section-container">
           <motion.div
             className="max-w-3xl mx-auto text-center space-y-4 sm:space-y-6"
             initial={{ opacity: 0, y: 30 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8 }}
+            style={{ opacity: 1 }}
           >
             <motion.h1
-              className="text-primary text-3xl sm:text-4xl md:text-5xl lg:text-6xl leading-tight sm:leading-snug"
+              className="text-black font-black text-3xl sm:text-4xl md:text-5xl lg:text-6xl leading-tight sm:leading-snug"
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
+              style={{ opacity: 1, color: '#000000' }}
               transition={{ duration: 0.6, delay: 0.1 }}
             >
               Own a Premium Car Detailing Studio{" "}
@@ -137,7 +139,7 @@ Please provide more details about the partnership program. Thank you!`;
             </motion.div>
 
             <motion.p
-              className="text-base sm:text-lg text-muted-foreground px-2 sm:px-0 leading-relaxed"
+              className="text-base sm:text-lg text-black font-medium px-2 sm:px-0 leading-relaxed"
               initial={{ opacity: 0 }}
               animate={{ opacity: 1 }}
               transition={{ duration: 0.6, delay: 0.2 }}
@@ -682,7 +684,7 @@ Please provide more details about the partnership program. Thank you!`;
 
       {/* Investment Breakdown */}
       <section className="w-full py-12 sm:py-16 md:py-24 lg:py-32 relative overflow-hidden">
-        <GsapInvestmentBackground className="opacity-80" />
+        {/* Background Animation Removed */}
         <div className="section-container">
           <motion.div
             className="max-w-5xl mx-auto text-center mb-10 sm:mb-14 md:mb-16 px-2"

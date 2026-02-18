@@ -66,7 +66,8 @@ export default function GsapFranchiseHeroBackground({ className = "" }: { classN
             className={`absolute inset-0 overflow-hidden pointer-events-none z-0 ${className}`}
         >
             {/* Base Gradient */}
-            <div className="absolute inset-0 bg-gradient-to-br from-white via-blue-50/20 to-accent/5" />
+            {/* Base Gradient - Removed */}
+            <div className="absolute inset-0 bg-transparent" />
 
             {/* SVG Network Overlay */}
             <svg

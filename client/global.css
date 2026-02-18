@@ -46,7 +46,7 @@
 
     /* Muted */
     --muted: 210 10% 80%;
-    --muted-foreground: 210 10% 40%; /* Improved contrast from 50% to 40% */
+    --muted-foreground: 210 10% 20%; /* Darkened from 40% for better contrast */
 
     /* Borders & Inputs */
     --border: 210 10% 85%;
