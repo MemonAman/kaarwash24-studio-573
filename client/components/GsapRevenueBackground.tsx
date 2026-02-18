@@ -52,7 +52,8 @@ export default function GsapRevenueBackground({ className = "" }: { className?: 
             className={`absolute inset-0 overflow-hidden pointer-events-none z-0 ${className}`}
         >
             {/* Base Gradient - Gold/Green hint for wealth */}
-            <div className="absolute inset-0 bg-gradient-to-b from-yellow-50/20 via-white to-green-50/20" />
+            {/* Base Gradient - Removed Whiteness */}
+            <div className="absolute inset-0 bg-transparent" />
 
             {/* Upward Trend Graphs */}
             <svg

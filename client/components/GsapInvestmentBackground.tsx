@@ -48,7 +48,8 @@ export default function GsapInvestmentBackground({ className = "" }: { className
             className={`absolute inset-0 overflow-hidden pointer-events-none z-0 ${className}`}
         >
             {/* Rich Green/Teal Gradient for Money/Investment theme */}
-            <div className="absolute inset-0 bg-gradient-to-b from-white via-teal-50/30 to-emerald-50/20" />
+            {/* Rich Green/Teal Gradient - Removed Whiteness */}
+            <div className="absolute inset-0 bg-transparent" />
 
             {/* Rising "Bill" Shapes */}
             {[...Array(6)].map((_, i) => (

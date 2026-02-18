@@ -684,7 +684,7 @@ Please provide more details about the partnership program. Thank you!`;
 
       {/* Investment Breakdown */}
       <section className="w-full py-12 sm:py-16 md:py-24 lg:py-32 relative overflow-hidden">
-        {/* Background Animation Removed */}
+        <GsapInvestmentBackground className="" />
         <div className="section-container">
           <motion.div
             className="max-w-5xl mx-auto text-center mb-10 sm:mb-14 md:mb-16 px-2"
