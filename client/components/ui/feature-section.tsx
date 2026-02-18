@@ -25,7 +25,24 @@ export function FeatureSteps({
   const [currentFeature, setCurrentFeature] = useState(0)
   const [progress, setProgress] = useState(0)
 
-  // ... (useEffect hook remains the same) ...
+  useEffect(() => {
+    const timer = setInterval(() => {
+      setCurrentFeature((prev) => (prev + 1) % features.length)
+      setProgress(0)
+    }, autoPlayInterval)
+
+    const progressTimer = setInterval(() => {
+      setProgress((prev) => {
+        if (prev >= 100) return 100
+        return prev + 100 / (autoPlayInterval / 100)
+      })
+    }, 100)
+
+    return () => {
+      clearInterval(timer)
+      clearInterval(progressTimer)
+    }
+  }, [autoPlayInterval, features.length, currentFeature])
 
   return (
     <div className={`relative overflow-hidden p-8 md:p-16 ${className}`}>

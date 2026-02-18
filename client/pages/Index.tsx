@@ -671,7 +671,7 @@ export default function Home() {
           }
         ]}
         title="Our Detailing Process"
-        autoPlayInterval={5000}
+        autoPlayInterval={3000}
       />
 
       {/* View All Services Button */}
