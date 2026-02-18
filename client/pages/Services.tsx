@@ -305,6 +305,7 @@ export default function Services() {
 
   const serviceCategories = [
     {
+      id: "car-wash",
       title: "Professional Car Wash Services",
       description: "Professional exterior wash with advanced water systems",
       color: "blue",
@@ -346,6 +347,7 @@ export default function Services() {
       ],
     },
     {
+      id: "interior-detailing",
       title: "Interior Cleaning & Detailing",
       description: "Deep clean for upholstery, carpets, and air quality",
       color: "purple",
@@ -387,6 +389,7 @@ export default function Services() {
       ],
     },
     {
+      id: "paint-protection",
       title: "Paint Protection & Correction",
       description: "Advanced protection for paint longevity and shine",
       color: "emerald",
@@ -440,6 +443,7 @@ export default function Services() {
       ],
     },
     {
+      id: "wheels-engine",
       title: "Wheels, Tyres & Engine Care",
       description: "Specialized wheel, tyre, and engine maintenance services",
       color: "orange",
@@ -481,6 +485,7 @@ export default function Services() {
       ],
     },
     {
+      id: "specialty",
       title: "Specialty & Vision Treatments",
       description: "Premium glass and lighting treatments for enhanced safety and clarity",
       color: "indigo",
@@ -660,6 +665,7 @@ export default function Services() {
           {serviceCategories.map((category, idx) => (
             <motion.div
               key={idx}
+              id={category.id}
               className="mb-20 relative"
               initial={{ opacity: 0, y: 30 }}
               whileInView={{ opacity: 1, y: 0 }}
@@ -1458,157 +1464,7 @@ export default function Services() {
       </section>
 
       {/* Footer */}
-      <footer className="bg-gradient-to-br from-primary via-primary/98 to-primary/95 text-primary-foreground py-6 md:py-8 border-t-4 border-accent relative overflow-hidden">
-        {/* Animated background elements */}
-        <motion.div
-          className="absolute top-0 right-0 w-96 h-96 bg-accent/10 rounded-full blur-3xl"
-          animate={{ x: [0, 30, 0], y: [0, -30, 0] }}
-          transition={{ duration: 8, repeat: Infinity }}
-        />
-        <motion.div
-          className="absolute bottom-10 left-0 w-72 h-72 bg-accent/5 rounded-full blur-3xl"
-          animate={{ x: [0, -30, 0], y: [0, 30, 0] }}
-          transition={{ duration: 10, repeat: Infinity, delay: 1 }}
-        />
 
-        <div className="section-container relative z-10">
-          <div className="grid grid-cols-2 md:grid-cols-5 gap-4 md:gap-5 mb-6">
-            {/* Brand - Compact */}
-            <motion.div
-              className="space-y-2"
-              initial={{ opacity: 0, y: 10 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.4 }}
-              viewport={{ once: false, amount: 0.3 }}
-            >
-              <img
-                src="https://cdn.builder.io/api/v1/image/assets%2F0ecdac731651420eb28fa7d1805a1410%2Fc46b313ed0f344249856f2e89e366417?format=webp&width=800&height=1200"
-                alt="Kaarwash24"
-                className="h-8 w-auto"
-              />
-              <p className="text-primary-foreground/70 text-xs leading-tight">
-                Premium Detailing
-              </p>
-            </motion.div>
-
-            {/* Quick Links */}
-            <motion.div
-              className="space-y-2"
-              initial={{ opacity: 0, y: 10 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.4, delay: 0.05 }}
-              viewport={{ once: false, amount: 0.3 }}
-            >
-              <h4 className="font-bold text-white text-sm tracking-widest mb-2 flex items-center gap-1">
-                <span className="w-0.5 h-3 bg-accent rounded-full"></span>Links
-              </h4>
-              <ul className="space-y-1 text-xs text-primary-foreground/70">
-                <li><Link to="/" className="hover:text-accent transition-colors">Home</Link></li>
-                <li><Link to="/services" className="hover:text-accent transition-colors">Services</Link></li>
-                <li><Link to="/franchise" className="hover:text-accent transition-colors">Franchise</Link></li>
-                <li><Link to="/contact" className="hover:text-accent transition-colors">Contact</Link></li>
-              </ul>
-            </motion.div>
-
-            {/* Contact */}
-            <motion.div
-              className="space-y-2"
-              initial={{ opacity: 0, y: 10 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.4, delay: 0.1 }}
-              viewport={{ once: false, amount: 0.3 }}
-            >
-              <h4 className="font-bold text-white text-sm tracking-widest mb-2 flex items-center gap-1">
-                <span className="w-0.5 h-3 bg-accent rounded-full"></span>Contact
-              </h4>
-              <ul className="space-y-1 text-xs text-primary-foreground/70">
-                <li><a href="tel:+917480011800" className="hover:text-accent transition-colors">+91 74800 11800</a></li>
-                <li><a href="mailto:info@kaarwash24.com" className="hover:text-accent transition-colors">info@kaarwash24.com</a></li>
-                <li className="text-primary-foreground/60">9 AM – 8 PM</li>
-              </ul>
-            </motion.div>
-
-            {/* Social */}
-            <motion.div
-              className="space-y-3"
-              initial={{ opacity: 0, y: 10 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.4, delay: 0.15 }}
-              viewport={{ once: false, amount: 0.3 }}
-            >
-              <h4 className="font-bold text-white text-sm tracking-widest mb-3 flex items-center gap-1">
-                <span className="w-0.5 h-3 bg-accent rounded-full"></span>Follow Us
-              </h4>
-              <div className="flex gap-4">
-                {[
-                  { name: "Instagram", href: "https://share.google/jBg4bUBFmpQtG8Byb", icon: Instagram },
-                  { name: "Facebook", href: "https://share.google/Peohv8YzvM6vxww1f", icon: Facebook },
-                  { name: "YouTube", href: "https://share.google/J9TqQcLHVoHxz87eG", icon: Youtube }
-                ].map((social, idx) => (
-                  <motion.a
-                    key={idx}
-                    href={social.href}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    title={social.name}
-                    aria-label={`Visit our ${social.name} page`}
-                    className="text-primary-foreground/70 hover:text-accent transition-colors"
-                    whileHover={{ x: 3, scale: 1.2 }}
-                    whileTap={{ scale: 0.95 }}
-                  >
-                    <social.icon className="w-5 h-5" />
-                  </motion.a>
-                ))}
-              </div>
-            </motion.div>
-
-            {/* Service Areas */}
-            <motion.div
-              className="space-y-2"
-              initial={{ opacity: 0, y: 10 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.4, delay: 0.2 }}
-              viewport={{ once: false, amount: 0.3 }}
-            >
-              <h4 className="font-bold text-white text-sm tracking-widest mb-2 flex items-center gap-1">
-                <span className="w-0.5 h-3 bg-accent rounded-full"></span>Service Areas
-              </h4>
-              <div className="grid grid-cols-2 gap-x-2 gap-y-1">
-                {["Gota", "Prahlad Nagar", "SG Highway", "Bodakdev", "Thaltej", "Navrangpura"].map((area, idx) => (
-                  <p key={idx} className="text-xs text-primary-foreground/70 hover:text-accent transition-colors cursor-pointer whitespace-nowrap overflow-hidden text-ellipsis">
-                    📍 {area}
-                  </p>
-                ))}
-              </div>
-            </motion.div>
-          </div>
-
-          {/* Divider with gradient */}
-          <motion.div
-            className="h-px bg-gradient-to-r from-transparent via-accent/30 to-transparent my-3"
-            initial={{ scaleX: 0 }}
-            whileInView={{ scaleX: 1 }}
-            transition={{ duration: 0.8, delay: 0.3 }}
-            viewport={{ once: false, amount: 0.3 }}
-          />
-
-          {/* Bottom Credit */}
-          <motion.div
-            className="flex flex-col md:flex-row items-center justify-between text-center md:text-left text-xs text-primary-foreground/50"
-            initial={{ opacity: 0 }}
-            whileInView={{ opacity: 1 }}
-            transition={{ duration: 0.4, delay: 0.4 }}
-            viewport={{ once: false, amount: 0.3 }}
-          >
-            <p>© 2024 Kaarwash24 • Premium Car Detailing</p>
-            <div className="flex items-center gap-1 text-accent text-xs mt-1 md:mt-0">
-              <span className="w-1 h-1 bg-accent rounded-full"></span>
-              Built for Excellence
-              <span className="w-1 h-1 bg-accent rounded-full"></span>
-            </div>
-          </motion.div>
-        </div>
-      </footer>
     </div>
   );
 }

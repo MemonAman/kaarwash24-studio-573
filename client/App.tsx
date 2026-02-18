@@ -8,6 +8,8 @@ import { BrowserRouter, Routes, Route } from "react-router-dom";
 import { Suspense, lazy, useEffect } from "react";
 import NotFound from "./pages/NotFound";
 import FloatingCTA from "./components/FloatingCTA";
+import Footer from "./components/Footer";
+import ScrollToTop from "./components/ScrollToTop";
 import { initWebVitals } from "@/utils/web-vitals";
 import { prefersReducedMotion } from "@/utils/performance";
 
@@ -72,6 +74,7 @@ const App = () => {
         <Toaster />
         <Sonner />
         <BrowserRouter>
+          <ScrollToTop />
           <Suspense fallback={<PageLoader />}>
             <Routes>
               <Route path="/" element={<Index />} />
@@ -82,10 +85,11 @@ const App = () => {
               <Route path="*" element={<NotFound />} />
             </Routes>
           </Suspense>
+          <Footer />
           <FloatingCTA />
         </BrowserRouter>
       </TooltipProvider>
-    </QueryClientProvider>
+    </QueryClientProvider >
   );
 };
 
