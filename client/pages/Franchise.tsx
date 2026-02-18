@@ -1674,7 +1674,7 @@ Please provide more details about the partnership program. Thank you!`;
       </section>
 
       {/* Become a Partner Section */}
-      <section className="w-full py-12 sm:py-16 md:py-24 lg:py-32 bg-gradient-to-b from-white via-accent/5 to-white relative overflow-hidden">
+      <section id="form" className="w-full py-12 sm:py-16 md:py-24 lg:py-32 bg-gradient-to-b from-white via-accent/5 to-white relative overflow-hidden">
         <GsapPartnershipBackground className="opacity-60" />
         <div className="section-container">
           <motion.div

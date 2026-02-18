@@ -293,12 +293,14 @@ export default function Home() {
                   damping: 10,
                 }}
               >
-                <Link
-                  to="/services"
+                <a
+                  href="https://wa.me/917480011800?text=Hello,%20I%20would%20like%20to%20book%20a%20car%20wash"
+                  target="_blank"
+                  rel="noopener noreferrer"
                   className="relative overflow-hidden px-8 py-3 bg-accent text-accent-foreground font-bold rounded-lg hover:bg-opacity-90 transition-all duration-300 text-center border-2 border-accent shadow-lg hover:shadow-xl inline-block uppercase text-sm tracking-wide hover:scale-105 btn-hover-effect"
                 >
                   Book a Car Wash
-                </Link>
+                </a>
               </motion.div>
 
               <motion.div
@@ -313,7 +315,9 @@ export default function Home() {
                 }}
               >
                 <a
-                  href="https://wa.me/"
+                  href="https://wa.me/917480011800?text=Hello,%20I%20would%20like%20to%20get%20a%20free%20quote"
+                  target="_blank"
+                  rel="noopener noreferrer"
                   className="relative overflow-hidden px-8 py-3 bg-white/90 text-primary font-bold rounded-lg hover:bg-white transition-all duration-300 text-center shadow-lg hover:shadow-xl inline-block uppercase text-sm tracking-wide hover:scale-105 btn-hover-effect"
                 >
                   Get a Free Quote on WhatsApp
