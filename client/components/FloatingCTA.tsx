@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { motion } from "framer-motion";
-import { MessageCircle, X, Calendar } from "lucide-react";
+import { MessageCircle, X } from "lucide-react";
 
 export default function FloatingCTA() {
   const [showModal, setShowModal] = useState(false);
@@ -219,7 +219,7 @@ Please confirm availability. Thank you!`;
                   </motion.select>
                 </motion.div>
 
-                {/* Preferred Date Field */}
+                {/* Preferred Date Field - Native Input */}
                 <motion.div
                   initial={{ opacity: 0, y: 15 }}
                   animate={{ opacity: 1, y: 0 }}
@@ -231,12 +231,12 @@ Please confirm availability. Thank you!`;
                   </label>
                   <motion.input
                     id="floating-date"
-                    type="text"
+                    type="date"
                     name="preferredDate"
                     value={formData.preferredDate}
                     onChange={handleInputChange}
-                    placeholder="e.g., 20-02-2025 or flexible"
-                    className="w-full px-4 py-2.5 border-2 border-border rounded-lg bg-white focus:outline-none focus:ring-2 focus:ring-accent focus:border-transparent transition-all"
+                    min={new Date().toISOString().split("T")[0]} // Restrict past dates
+                    className="w-full px-4 py-2.5 border-2 border-border rounded-lg bg-white focus:outline-none focus:ring-2 focus:ring-accent focus:border-transparent transition-all text-gray-700"
                     whileFocus={{ scale: 1.02 }}
                   />
                 </motion.div>
