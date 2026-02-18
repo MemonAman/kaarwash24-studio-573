@@ -9,10 +9,10 @@ interface AnimatedCardProps {
   delay?: number;
 }
 
-export const AnimatedCard = ({ 
-  children, 
-  className = "", 
-  delay = 0 
+export const AnimatedCard = ({
+  children,
+  className = "",
+  delay = 0
 }: AnimatedCardProps) => {
   return (
     <motion.div
@@ -24,7 +24,7 @@ export const AnimatedCard = ({
         delay: delay * 0.1,
         ease: "easeOut",
       }}
-      viewport={{ once: false, amount: 0.3 }}
+      viewport={{ once: true, amount: 0.3 }}
       className={className}
     >
       {children}
@@ -64,10 +64,10 @@ interface AnimatedTextProps {
   delay?: number;
 }
 
-export const AnimatedTextReveal = ({ 
-  text, 
-  className = "", 
-  delay = 0 
+export const AnimatedTextReveal = ({
+  text,
+  className = "",
+  delay = 0
 }: AnimatedTextProps) => {
   const words = text.split(" ");
 
@@ -82,7 +82,7 @@ export const AnimatedTextReveal = ({
             duration: 0.4,
             delay: delay + index * 0.05,
           }}
-          viewport={{ once: false, amount: 0.5 }}
+          viewport={{ once: true, amount: 0.5 }}
           className="inline-block mr-2"
         >
           {word}
@@ -98,9 +98,9 @@ interface AnimatedIconHoverProps {
   className?: string;
 }
 
-export const AnimatedIconHover = ({ 
-  children, 
-  className = "" 
+export const AnimatedIconHover = ({
+  children,
+  className = ""
 }: AnimatedIconHoverProps) => {
   return (
     <motion.div
@@ -114,10 +114,10 @@ export const AnimatedIconHover = ({
 };
 
 // ============ ANIMATED SCALE CARD ============
-export const AnimatedScaleCard = ({ 
-  children, 
-  className = "", 
-  delay = 0 
+export const AnimatedScaleCard = ({
+  children,
+  className = "",
+  delay = 0
 }: AnimatedCardProps) => {
   return (
     <motion.div
@@ -128,7 +128,7 @@ export const AnimatedScaleCard = ({
         duration: 0.5,
         delay: delay * 0.1,
       }}
-      viewport={{ once: false, amount: 0.3 }}
+      viewport={{ once: true, amount: 0.3 }}
       className={className}
     >
       {children}
@@ -137,10 +137,10 @@ export const AnimatedScaleCard = ({
 };
 
 // ============ ANIMATED BORDER CARD ============
-export const AnimatedBorderCard = ({ 
-  children, 
-  className = "", 
-  delay = 0 
+export const AnimatedBorderCard = ({
+  children,
+  className = "",
+  delay = 0
 }: AnimatedCardProps) => {
   return (
     <motion.div
@@ -150,7 +150,7 @@ export const AnimatedBorderCard = ({
         duration: 0.5,
         delay: delay * 0.1,
       }}
-      viewport={{ once: false, amount: 0.3 }}
+      viewport={{ once: true, amount: 0.3 }}
       className={className}
       whileHover="hover"
     >
@@ -177,10 +177,10 @@ interface AnimatedFloatingProps {
   duration?: number;
 }
 
-export const AnimatedFloating = ({ 
-  children, 
-  className = "", 
-  duration = 3 
+export const AnimatedFloating = ({
+  children,
+  className = "",
+  duration = 3
 }: AnimatedFloatingProps) => {
   return (
     <motion.div
@@ -205,9 +205,9 @@ interface AnimatedSlideInProps {
   direction?: "left" | "right" | "up" | "down";
 }
 
-export const AnimatedSlideIn = ({ 
-  children, 
-  className = "", 
+export const AnimatedSlideIn = ({
+  children,
+  className = "",
   delay = 0,
   direction = "left"
 }: AnimatedSlideInProps) => {
@@ -227,7 +227,7 @@ export const AnimatedSlideIn = ({
         delay,
         ease: "easeOut",
       }}
-      viewport={{ once: false, amount: 0.3 }}
+      viewport={{ once: true, amount: 0.3 }}
       className={className}
     >
       {children}
@@ -242,24 +242,24 @@ interface AnimatedCounterProps {
   className?: string;
 }
 
-export const AnimatedCounter = ({ 
-  value, 
-  suffix = "", 
-  className = "" 
+export const AnimatedCounter = ({
+  value,
+  suffix = "",
+  className = ""
 }: AnimatedCounterProps) => {
   return (
     <motion.div
       initial={{ opacity: 0 }}
       whileInView={{ opacity: 1 }}
-      onViewportEnter={() => {}}
-      viewport={{ once: false }}
+      onViewportEnter={() => { }}
+      viewport={{ once: true }}
       className={className}
     >
       <motion.span
         initial={{ opacity: 0 }}
         whileInView={{ opacity: 1 }}
         transition={{ duration: 0.5 }}
-        viewport={{ once: false }}
+        viewport={{ once: true }}
       >
         {value}
       </motion.span>
@@ -269,9 +269,9 @@ export const AnimatedCounter = ({
 };
 
 // ============ ANIMATED PULSE ============
-export const AnimatedPulse = ({ 
-  children, 
-  className = "" 
+export const AnimatedPulse = ({
+  children,
+  className = ""
 }: AnimatedCardProps) => {
   return (
     <motion.div

@@ -57,7 +57,7 @@ function CarouselGallery() {
       className="flex items-center justify-center min-h-[700px]"
       initial={{ opacity: 0 }}
       whileInView={{ opacity: 1 }}
-      viewport={{ once: false, amount: 0.3 }}
+      viewport={{ once: true, amount: 0.3 }}
       transition={{ duration: 0.6 }}
     >
       <div
@@ -196,7 +196,7 @@ function StackedCard({ item, index, isHovered, spreadPosition, zIndex, isSelecte
     <motion.div
       initial={{ opacity: 0, scale: 0.8 }}
       whileInView={{ opacity: 1, scale: 1 }}
-      viewport={{ once: false, amount: 0.3 }}
+      viewport={{ once: true, amount: 0.3 }}
       animate={{
         x: isHovered ? spreadPosition.x : 0,
         y: isHovered ? spreadPosition.y : 0,
@@ -645,14 +645,14 @@ export default function Services() {
           initial={{ width: 0 }}
           whileInView={{ width: "80%" }}
           transition={{ duration: 1, ease: "easeOut" }}
-          viewport={{ once: false, amount: 0.5 }}
+          viewport={{ once: true, amount: 0.5 }}
           className="h-1 bg-gradient-to-r from-transparent via-accent to-transparent rounded-full shadow-lg"
         />
         <motion.div
           initial={{ opacity: 0, scale: 0.8 }}
           whileInView={{ opacity: 1, scale: 1 }}
           transition={{ duration: 0.6, delay: 0.5 }}
-          viewport={{ once: false, amount: 0.5 }}
+          viewport={{ once: true, amount: 0.5 }}
           className="absolute px-6 py-2 bg-white rounded-full border-2 border-accent text-accent font-bold text-sm tracking-widest uppercase"
         >
           ✨ Premium Services
@@ -670,7 +670,7 @@ export default function Services() {
               initial={{ opacity: 0, y: 30 }}
               whileInView={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.6, delay: idx * 0.15 }}
-              viewport={{ once: false, amount: 0.2 }}
+              viewport={{ once: true, amount: 0.2 }}
             >
               {/* Animated Background for this specific service category - Always Visible */}
               <div className="absolute inset-x-0 -top-10 -bottom-10 -z-10 rounded-[3rem] overflow-hidden opacity-100 bg-white/50 backdrop-blur-sm shadow-sm border border-slate-100">
@@ -683,7 +683,7 @@ export default function Services() {
                 initial={{ opacity: 0, scale: 0.9, y: 30 }}
                 whileInView={{ opacity: 1, scale: 1, y: 0 }}
                 transition={{ duration: 0.7, delay: idx * 0.2 }}
-                viewport={{ once: false, amount: 0.3 }}
+                viewport={{ once: true, amount: 0.3 }}
                 whileHover={{ scale: 1.02, y: -5 }}
               >
                 {/* Animated background shapes */}
@@ -736,7 +736,7 @@ export default function Services() {
                 initial={{ opacity: 0 }}
                 whileInView={{ opacity: 1 }}
                 transition={{ duration: 0.6, delay: 0.2 }}
-                viewport={{ once: false, amount: 0.3 }}
+                viewport={{ once: true, amount: 0.3 }}
               >
                 <table className="w-full min-w-max sm:min-w-0">
                   <thead>
@@ -766,7 +766,7 @@ export default function Services() {
                         initial={{ opacity: 0, x: -30 }}
                         whileInView={{ opacity: 1, x: 0 }}
                         transition={{ duration: 0.5, delay: 0.3 + sidx * 0.08 }}
-                        viewport={{ once: false, amount: 0.3 }}
+                        viewport={{ once: true, amount: 0.3 }}
                         whileHover={{ scale: 1.02, x: 5 }}
                       >
                         <td className="py-2 sm:py-3 md:py-5 px-2 sm:px-4 md:px-6 text-foreground font-bold text-xs sm:text-sm md:text-lg group-hover:text-primary transition-colors whitespace-normal sm:whitespace-nowrap">
@@ -817,7 +817,7 @@ export default function Services() {
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6 }}
-            viewport={{ once: false, amount: 0.3 }}
+            viewport={{ once: true, amount: 0.3 }}
           >
             <h2 className="text-primary text-4xl font-black mb-6">Ceramic Coating Protection Plans</h2>
             <motion.div
@@ -825,7 +825,7 @@ export default function Services() {
               initial={{ width: 0 }}
               whileInView={{ width: 160 }}
               transition={{ duration: 0.8, delay: 0.2 }}
-              viewport={{ once: false, amount: 0.3 }}
+              viewport={{ once: true, amount: 0.3 }}
             />
             <p className="text-lg text-muted-foreground mt-6">Choose your perfect protection plan with bonus maintenance included</p>
           </motion.div>
@@ -836,7 +836,7 @@ export default function Services() {
               initial={{ opacity: 0, scale: 0.95 }}
               whileInView={{ opacity: 1, scale: 1 }}
               transition={{ duration: 0.6, delay: 0.2 }}
-              viewport={{ once: false, amount: 0.3 }}
+              viewport={{ once: true, amount: 0.3 }}
             >
               <div className="overflow-x-auto">
                 <table className="w-full border-collapse min-w-max sm:min-w-0">
@@ -907,7 +907,7 @@ export default function Services() {
                         initial={{ opacity: 0, y: 20, x: -30 }}
                         whileInView={{ opacity: 1, y: 0, x: 0 }}
                         transition={{ duration: 0.5, delay: 0.3 + idx * 0.12 }}
-                        viewport={{ once: false, amount: 0.3 }}
+                        viewport={{ once: true, amount: 0.3 }}
                         whileHover={!plan.isPopular ? { scale: 1.02, x: 5, backgroundColor: "rgba(252, 182, 244, 0.3)" } : { scale: 1.02 }}
                       >
                         <td className="py-2 sm:py-3 md:py-4 px-2 sm:px-3 md:px-6 text-foreground font-bold text-xs sm:text-sm md:text-base border-r border-gray-100 whitespace-nowrap">
@@ -956,7 +956,7 @@ export default function Services() {
               initial={{ opacity: 0, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.6, delay: 0.6 }}
-              viewport={{ once: false, amount: 0.3 }}
+              viewport={{ once: true, amount: 0.3 }}
             >
               <p className="text-muted-foreground text-sm">
                 <span className="font-bold text-primary">💡 Pro Tip:</span> The 3-Year plan is our most popular choice with 2 FREE maintenance sessions included!
@@ -976,7 +976,7 @@ export default function Services() {
             initial={{ opacity: 0, y: -20 }}
             whileInView={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6 }}
-            viewport={{ once: false, amount: 0.3 }}
+            viewport={{ once: true, amount: 0.3 }}
           >
             <motion.div
               className="w-3 h-3 bg-accent rounded-full"
@@ -1001,7 +1001,7 @@ export default function Services() {
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6 }}
-            viewport={{ once: false, amount: 0.3 }}
+            viewport={{ once: true, amount: 0.3 }}
           >
             {/* Decorative lines */}
             <motion.div
@@ -1009,14 +1009,14 @@ export default function Services() {
               initial={{ opacity: 0 }}
               whileInView={{ opacity: 1 }}
               transition={{ duration: 0.8, delay: 0.1 }}
-              viewport={{ once: false, amount: 0.3 }}
+              viewport={{ once: true, amount: 0.3 }}
             >
               <motion.div
                 className="h-1.5 flex-1 max-w-xs bg-gradient-to-r from-transparent via-accent/60 to-accent rounded-full"
                 initial={{ width: 0 }}
                 whileInView={{ width: "100%" }}
                 transition={{ duration: 1, delay: 0.2 }}
-                viewport={{ once: false, amount: 0.3 }}
+                viewport={{ once: true, amount: 0.3 }}
               />
               <motion.div
                 animate={{ rotate: 360 }}
@@ -1030,7 +1030,7 @@ export default function Services() {
                 initial={{ width: 0 }}
                 whileInView={{ width: "100%" }}
                 transition={{ duration: 1, delay: 0.2 }}
-                viewport={{ once: false, amount: 0.3 }}
+                viewport={{ once: true, amount: 0.3 }}
               />
             </motion.div>
 
@@ -1040,7 +1040,7 @@ export default function Services() {
               initial={{ opacity: 0, scale: 0.8 }}
               whileInView={{ opacity: 1, scale: 1 }}
               transition={{ duration: 0.6, delay: 0.2, type: "spring", stiffness: 100 }}
-              viewport={{ once: false, amount: 0.3 }}
+              viewport={{ once: true, amount: 0.3 }}
             >
               <motion.div
                 className="absolute inset-0 bg-gradient-to-r from-accent/20 via-accent/10 to-transparent rounded-3xl blur-2xl opacity-50 -z-10"
@@ -1058,14 +1058,14 @@ export default function Services() {
               initial={{ opacity: 0 }}
               whileInView={{ opacity: 1 }}
               transition={{ duration: 0.6, delay: 0.3 }}
-              viewport={{ once: false, amount: 0.3 }}
+              viewport={{ once: true, amount: 0.3 }}
             >
               <motion.div
                 className="h-1.5 bg-gradient-to-r from-teal-500 via-cyan-500 to-blue-500 rounded-full relative overflow-hidden"
                 initial={{ width: 0 }}
                 whileInView={{ width: 200 }}
                 transition={{ duration: 1, delay: 0.4 }}
-                viewport={{ once: false, amount: 0.3 }}
+                viewport={{ once: true, amount: 0.3 }}
               >
                 <motion.div
                   className="absolute inset-0 bg-gradient-to-r from-teal-500 via-cyan-500 to-blue-500 opacity-0"
@@ -1082,7 +1082,7 @@ export default function Services() {
               initial={{ opacity: 0, y: 10 }}
               whileInView={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.6, delay: 0.4 }}
-              viewport={{ once: false, amount: 0.3 }}
+              viewport={{ once: true, amount: 0.3 }}
             >
               Showcase of our premium car detailing work
             </motion.p>
@@ -1093,7 +1093,7 @@ export default function Services() {
               initial={{ opacity: 0 }}
               whileInView={{ opacity: 1 }}
               transition={{ duration: 0.6, delay: 0.5 }}
-              viewport={{ once: false, amount: 0.3 }}
+              viewport={{ once: true, amount: 0.3 }}
             >
               <motion.span
                 className="text-2xl"
@@ -1127,7 +1127,7 @@ export default function Services() {
             initial={{ opacity: 0 }}
             whileInView={{ opacity: 1 }}
             transition={{ duration: 0.6, delay: 0.6 }}
-            viewport={{ once: false, amount: 0.3 }}
+            viewport={{ once: true, amount: 0.3 }}
           >
             <motion.div
               className="text-center text-sm text-muted-foreground font-semibold"
@@ -1153,7 +1153,7 @@ export default function Services() {
             initial={{ opacity: 0 }}
             whileInView={{ opacity: 1 }}
             transition={{ duration: 0.6, delay: 0.3 }}
-            viewport={{ once: false, amount: 0.3 }}
+            viewport={{ once: true, amount: 0.3 }}
           >
             {[
               { icon: "🚗", image: "https://cdn.builder.io/api/v1/image/assets%2Fb4f10bd3dead499f9406b31e932e32c5%2F9495106c16044aeca37a9741623b813c?format=webp&width=800&height=1200", number: "10,000+", label: "Cars Serviced", gradient: "from-blue-500/20 via-cyan-500/10 to-blue-500/5", borderColor: "border-blue-300/50", iconBg: "bg-blue-500/20" },
@@ -1165,7 +1165,7 @@ export default function Services() {
                 initial={{ opacity: 0, y: 30, scale: 0.95 }}
                 whileInView={{ opacity: 1, y: 0, scale: 1 }}
                 transition={{ duration: 0.6, delay: 0.3 + idx * 0.1, type: "spring", stiffness: 100 }}
-                viewport={{ once: false, amount: 0.3 }}
+                viewport={{ once: true, amount: 0.3 }}
                 whileHover={{ y: -10, scale: 1.05, boxShadow: "0 20px 40px -10px rgba(0, 167, 157, 0.15)" }}
                 className={`relative overflow-hidden rounded-2xl border-2 ${stat.borderColor} shadow-lg hover:shadow-2xl transition-all p-8 group`}
               >
@@ -1202,7 +1202,7 @@ export default function Services() {
                     initial={{ opacity: 0 }}
                     whileInView={{ opacity: 1 }}
                     transition={{ duration: 0.6, delay: 0.4 + idx * 0.1 }}
-                    viewport={{ once: false, amount: 0.3 }}
+                    viewport={{ once: true, amount: 0.3 }}
                   >
                     {stat.number}
                   </motion.p>
@@ -1213,7 +1213,7 @@ export default function Services() {
                     initial={{ opacity: 0 }}
                     whileInView={{ opacity: 1 }}
                     transition={{ duration: 0.6, delay: 0.5 + idx * 0.1 }}
-                    viewport={{ once: false, amount: 0.3 }}
+                    viewport={{ once: true, amount: 0.3 }}
                   >
                     {stat.label}
                   </motion.p>
@@ -1241,7 +1241,7 @@ export default function Services() {
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6 }}
-            viewport={{ once: false, amount: 0.3 }}
+            viewport={{ once: true, amount: 0.3 }}
           >
             <h2 className="text-primary text-4xl font-black mb-3">Why Choose Our Services?</h2>
             <motion.div
@@ -1249,7 +1249,7 @@ export default function Services() {
               initial={{ width: 0 }}
               whileInView={{ width: 128 }}
               transition={{ duration: 0.8, delay: 0.2 }}
-              viewport={{ once: false, amount: 0.3 }}
+              viewport={{ once: true, amount: 0.3 }}
             />
           </motion.div>
 
@@ -1284,7 +1284,7 @@ export default function Services() {
                 initial={{ opacity: 0, y: 40, scale: 0.9 }}
                 whileInView={{ opacity: 1, y: 0, scale: 1 }}
                 transition={{ duration: 0.7, delay: idx * 0.15 }}
-                viewport={{ once: false, amount: 0.3 }}
+                viewport={{ once: true, amount: 0.3 }}
                 whileHover={{ y: -20, scale: 1.05, transition: { duration: 0.3, type: "spring", stiffness: 200 } }}
               >
                 <div className={`bg-gradient-to-br ${item.bg} p-8 rounded-2xl border-3 border-opacity-30 h-full shadow-lg hover:shadow-2xl transition-all relative overflow-hidden group cursor-pointer`}
@@ -1327,7 +1327,7 @@ export default function Services() {
                     initial={{ width: 0 }}
                     whileInView={{ width: "100%" }}
                     transition={{ duration: 0.6, delay: 0.3 + idx * 0.1 }}
-                    viewport={{ once: false, amount: 0.3 }}
+                    viewport={{ once: true, amount: 0.3 }}
                   />
                 </div>
               </motion.div>
@@ -1345,7 +1345,7 @@ export default function Services() {
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6 }}
-            viewport={{ once: false, amount: 0.3 }}
+            viewport={{ once: true, amount: 0.3 }}
           >
             <h2 className="text-primary text-4xl font-black mb-3">Frequently Asked Questions</h2>
             <motion.div
@@ -1353,7 +1353,7 @@ export default function Services() {
               initial={{ width: 0 }}
               whileInView={{ width: 128 }}
               transition={{ duration: 0.8, delay: 0.2 }}
-              viewport={{ once: false, amount: 0.3 }}
+              viewport={{ once: true, amount: 0.3 }}
             />
           </motion.div>
 
@@ -1367,7 +1367,7 @@ export default function Services() {
                   initial={{ opacity: 0, y: 25, x: -20 }}
                   whileInView={{ opacity: 1, y: 0, x: 0 }}
                   transition={{ duration: 0.6, delay: idx * 0.08 }}
-                  viewport={{ once: false, amount: 0.3 }}
+                  viewport={{ once: true, amount: 0.3 }}
                   whileHover={{ scale: 1.03, x: 10 }}
                 >
                   <button
@@ -1418,7 +1418,7 @@ export default function Services() {
                   initial={{ opacity: 0, y: 25, x: 20 }}
                   whileInView={{ opacity: 1, y: 0, x: 0 }}
                   transition={{ duration: 0.6, delay: idx * 0.08 }}
-                  viewport={{ once: false, amount: 0.3 }}
+                  viewport={{ once: true, amount: 0.3 }}
                   whileHover={{ scale: 1.03, x: -10 }}
                 >
                   <button

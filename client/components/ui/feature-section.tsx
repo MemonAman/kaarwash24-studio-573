@@ -38,7 +38,7 @@ export function FeatureSteps({
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.6 }}
-          viewport={{ once: false, amount: 0.3 }}
+          viewport={{ once: true, amount: 0.3 }}
         >
           {title}
         </motion.h2>
@@ -48,7 +48,7 @@ export function FeatureSteps({
           initial={{ width: 0 }}
           whileInView={{ width: 128 }}
           transition={{ duration: 0.8, delay: 0.2 }}
-          viewport={{ once: false, amount: 0.3 }}
+          viewport={{ once: true, amount: 0.3 }}
         />
 
         <div className="flex flex-col md:grid md:grid-cols-2 gap-8 md:gap-12 items-center">
@@ -58,7 +58,7 @@ export function FeatureSteps({
             initial={{ opacity: 0, x: -30 }}
             whileInView={{ opacity: 1, x: 0 }}
             transition={{ duration: 0.6 }}
-            viewport={{ once: false, amount: 0.3 }}
+            viewport={{ once: true, amount: 0.3 }}
           >
             {features.map((feature, index) => (
               <motion.div
@@ -123,7 +123,7 @@ export function FeatureSteps({
             initial={{ opacity: 0, scale: 0.9 }}
             whileInView={{ opacity: 1, scale: 1 }}
             transition={{ duration: 0.6 }}
-            viewport={{ once: false, amount: 0.3 }}
+            viewport={{ once: true, amount: 0.3 }}
           >
             <AnimatePresence mode="wait">
               {features.map(

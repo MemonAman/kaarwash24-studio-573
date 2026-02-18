@@ -182,7 +182,7 @@ Please provide more details about the partnership program. Thank you!`;
             initial={{ opacity: 0, scale: 0.8 }}
             whileInView={{ opacity: 1, scale: 1 }}
             transition={{ duration: 0.5, delay: 0.1 }}
-            viewport={{ once: false, amount: 0.3 }}
+            viewport={{ once: true, amount: 0.3 }}
           >
             <div className="inline-flex items-center gap-2 px-4 sm:px-6 py-2 sm:py-3 bg-gradient-to-r from-accent/15 to-accent/10 border-2 border-accent/40 rounded-full hover:border-accent/70 transition-all duration-300">
               <motion.span
@@ -205,7 +205,7 @@ Please provide more details about the partnership program. Thank you!`;
             initial={{ opacity: 0 }}
             whileInView={{ opacity: 1 }}
             transition={{ duration: 0.6 }}
-            viewport={{ once: false, amount: 0.3 }}
+            viewport={{ once: true, amount: 0.3 }}
           >
             {/* Animated decorative line above */}
             <motion.div
@@ -213,14 +213,14 @@ Please provide more details about the partnership program. Thank you!`;
               initial={{ opacity: 0, width: 0 }}
               whileInView={{ opacity: 1, width: "auto" }}
               transition={{ duration: 0.8, delay: 0.2 }}
-              viewport={{ once: false, amount: 0.3 }}
+              viewport={{ once: true, amount: 0.3 }}
             >
               <motion.div
                 className="h-1 flex-1 bg-gradient-to-r from-transparent to-accent rounded-full"
                 initial={{ width: 0 }}
                 whileInView={{ width: "100%" }}
                 transition={{ duration: 1, delay: 0.3 }}
-                viewport={{ once: false, amount: 0.3 }}
+                viewport={{ once: true, amount: 0.3 }}
               />
               <motion.div
                 animate={{ rotate: 360 }}
@@ -234,7 +234,7 @@ Please provide more details about the partnership program. Thank you!`;
                 initial={{ width: 0 }}
                 whileInView={{ width: "100%" }}
                 transition={{ duration: 1, delay: 0.3 }}
-                viewport={{ once: false, amount: 0.3 }}
+                viewport={{ once: true, amount: 0.3 }}
               />
             </motion.div>
 
@@ -244,7 +244,7 @@ Please provide more details about the partnership program. Thank you!`;
               initial={{ opacity: 0, y: 30 }}
               whileInView={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.7, delay: 0.2 }}
-              viewport={{ once: false, amount: 0.3 }}
+              viewport={{ once: true, amount: 0.3 }}
             >
               {/* First part - dark text */}
               <span className="text-primary">Why </span>
@@ -286,7 +286,7 @@ Please provide more details about the partnership program. Thank you!`;
               initial={{ opacity: 0, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.7, delay: 0.4 }}
-              viewport={{ once: false, amount: 0.3 }}
+              viewport={{ once: true, amount: 0.3 }}
             >
               Discover why entrepreneurs across India are choosing to partner with us for{" "}
               <span className="text-accent font-semibold">proven profitability</span> and{" "}
@@ -299,14 +299,14 @@ Please provide more details about the partnership program. Thank you!`;
               initial={{ opacity: 0 }}
               whileInView={{ opacity: 1 }}
               transition={{ duration: 0.6, delay: 0.5 }}
-              viewport={{ once: false, amount: 0.3 }}
+              viewport={{ once: true, amount: 0.3 }}
             >
               <motion.div
                 className="h-1 w-12 bg-gradient-to-r from-transparent to-accent rounded-full"
                 initial={{ width: 0 }}
                 whileInView={{ width: 48 }}
                 transition={{ duration: 0.8, delay: 0.6 }}
-                viewport={{ once: false, amount: 0.3 }}
+                viewport={{ once: true, amount: 0.3 }}
               />
               <motion.div
                 animate={{ scale: [1, 1.2, 1] }}
@@ -320,7 +320,7 @@ Please provide more details about the partnership program. Thank you!`;
                 initial={{ width: 0 }}
                 whileInView={{ width: 48 }}
                 transition={{ duration: 0.8, delay: 0.6 }}
-                viewport={{ once: false, amount: 0.3 }}
+                viewport={{ once: true, amount: 0.3 }}
               />
             </motion.div>
           </motion.div>
@@ -332,7 +332,7 @@ Please provide more details about the partnership program. Thank you!`;
                 initial={{ opacity: 0, y: 40, scale: 0.9 }}
                 whileInView={{ opacity: 1, y: 0, scale: 1 }}
                 transition={{ duration: 0.7, delay: idx * 0.15, type: "spring", stiffness: 100, damping: 15 }}
-                viewport={{ once: false, amount: 0.3 }}
+                viewport={{ once: true, amount: 0.3 }}
                 whileHover={{ y: -15, scale: 1.03 }}
               >
                 <div className="relative h-full group overflow-hidden rounded-2xl">
@@ -393,7 +393,7 @@ Please provide more details about the partnership program. Thank you!`;
                         whileInView={{ width: "100%" }}
                         whileHover={{ width: "120%" }}
                         transition={{ duration: 0.8, delay: 0.2 + idx * 0.1 }}
-                        viewport={{ once: false, amount: 0.3 }}
+                        viewport={{ once: true, amount: 0.3 }}
                       />
                     </div>
 
@@ -433,14 +433,14 @@ Please provide more details about the partnership program. Thank you!`;
             initial={{ opacity: 0, y: 30 }}
             whileInView={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.7 }}
-            viewport={{ once: false, amount: 0.3 }}
+            viewport={{ once: true, amount: 0.3 }}
           >
             <motion.div
               className="w-full"
               initial={{ opacity: 0 }}
               whileInView={{ opacity: 1 }}
               transition={{ duration: 0.6, delay: 0.3 }}
-              viewport={{ once: false, amount: 0.3 }}
+              viewport={{ once: true, amount: 0.3 }}
             >
               {/* Decorative Top Elements */}
               <motion.div
@@ -448,7 +448,7 @@ Please provide more details about the partnership program. Thank you!`;
                 initial={{ opacity: 0, y: -20 }}
                 whileInView={{ opacity: 1, y: 0 }}
                 transition={{ duration: 0.6, delay: 0.3 }}
-                viewport={{ once: false, amount: 0.3 }}
+                viewport={{ once: true, amount: 0.3 }}
               >
                 <motion.div
                   className="w-2.5 h-2.5 bg-accent rounded-full"
@@ -473,14 +473,14 @@ Please provide more details about the partnership program. Thank you!`;
                 initial={{ opacity: 0 }}
                 whileInView={{ opacity: 1 }}
                 transition={{ duration: 0.8, delay: 0.4 }}
-                viewport={{ once: false, amount: 0.3 }}
+                viewport={{ once: true, amount: 0.3 }}
               >
                 <motion.div
                   className="h-1 flex-1 max-w-xs bg-gradient-to-r from-transparent via-accent/50 to-accent rounded-full"
                   initial={{ width: 0 }}
                   whileInView={{ width: "100%" }}
                   transition={{ duration: 1, delay: 0.5 }}
-                  viewport={{ once: false, amount: 0.3 }}
+                  viewport={{ once: true, amount: 0.3 }}
                 />
                 <motion.div
                   animate={{ rotate: 360 }}
@@ -494,7 +494,7 @@ Please provide more details about the partnership program. Thank you!`;
                   initial={{ width: 0 }}
                   whileInView={{ width: "100%" }}
                   transition={{ duration: 1, delay: 0.5 }}
-                  viewport={{ once: false, amount: 0.3 }}
+                  viewport={{ once: true, amount: 0.3 }}
                 />
               </motion.div>
 
@@ -504,7 +504,7 @@ Please provide more details about the partnership program. Thank you!`;
                 initial={{ opacity: 0, scale: 0.8 }}
                 whileInView={{ opacity: 1, scale: 1 }}
                 transition={{ duration: 0.6, delay: 0.4, type: "spring", stiffness: 100 }}
-                viewport={{ once: false, amount: 0.3 }}
+                viewport={{ once: true, amount: 0.3 }}
               >
                 {/* Glowing background */}
                 <motion.div
@@ -520,7 +520,7 @@ Please provide more details about the partnership program. Thank you!`;
                     initial={{ opacity: 0, scale: 0.8 }}
                     whileInView={{ opacity: 1, scale: 1 }}
                     transition={{ duration: 0.6, delay: 0.6, type: "spring" }}
-                    viewport={{ once: false, amount: 0.3 }}
+                    viewport={{ once: true, amount: 0.3 }}
                   >
                     Provide:
                   </motion.span>
@@ -533,14 +533,14 @@ Please provide more details about the partnership program. Thank you!`;
                 initial={{ opacity: 0 }}
                 whileInView={{ opacity: 1 }}
                 transition={{ duration: 0.6, delay: 0.5 }}
-                viewport={{ once: false, amount: 0.3 }}
+                viewport={{ once: true, amount: 0.3 }}
               >
                 <motion.div
                   className="h-1.5 bg-gradient-to-r from-accent via-accent/60 to-accent/30 rounded-full relative overflow-hidden"
                   initial={{ width: 0 }}
                   whileInView={{ width: 180 }}
                   transition={{ duration: 1, delay: 0.6 }}
-                  viewport={{ once: false, amount: 0.3 }}
+                  viewport={{ once: true, amount: 0.3 }}
                 >
                   {/* Shimmer effect */}
                   <motion.div
@@ -574,7 +574,7 @@ Please provide more details about the partnership program. Thank you!`;
                     initial={{ opacity: 0, y: 40, scale: 0.9 }}
                     whileInView={{ opacity: 1, y: 0, scale: 1 }}
                     transition={{ duration: 0.7, delay: 0.3 + idx * 0.15, type: "spring", stiffness: 100, damping: 15 }}
-                    viewport={{ once: false, amount: 0.3 }}
+                    viewport={{ once: true, amount: 0.3 }}
                     whileHover={{ y: -12, scale: 1.03 }}
                   >
                     <div className="relative h-full group overflow-hidden">
@@ -630,7 +630,7 @@ Please provide more details about the partnership program. Thank you!`;
                               whileInView={{ width: "100%" }}
                               whileHover={{ width: "110%" }}
                               transition={{ duration: 0.8, delay: 0.3 + idx * 0.1 }}
-                              viewport={{ once: false, amount: 0.3 }}
+                              viewport={{ once: true, amount: 0.3 }}
                             />
                           </div>
 
@@ -645,7 +645,7 @@ Please provide more details about the partnership program. Thank you!`;
                           className="h-1.5 bg-gradient-to-r from-accent via-accent/70 to-accent/30 rounded-full mt-6 sm:mt-8"
                           initial={{ width: 0 }}
                           whileInView={{ width: "100%" }}
-                          viewport={{ once: false, amount: 0.3 }}
+                          viewport={{ once: true, amount: 0.3 }}
                           animate={{ boxShadow: ["0 0 0 0 rgba(0, 167, 157, 0)", "0 0 8px 0 rgba(0, 167, 157, 0.4)", "0 0 0 0 rgba(0, 167, 157, 0)"] }}
                           whileHover={{ boxShadow: "0 0 12px rgba(0, 167, 157, 0.6)" }}
                           transition={{
@@ -689,14 +689,14 @@ Please provide more details about the partnership program. Thank you!`;
             initial={{ opacity: 0, y: 30 }}
             whileInView={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.7 }}
-            viewport={{ once: false, amount: 0.3 }}
+            viewport={{ once: true, amount: 0.3 }}
           >
             <motion.h2
               className="text-primary text-center text-3xl sm:text-4xl md:text-5xl mb-4"
               initial={{ opacity: 0, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.6 }}
-              viewport={{ once: false, amount: 0.3 }}
+              viewport={{ once: true, amount: 0.3 }}
             >
               Investment Breakdown
             </motion.h2>
@@ -706,7 +706,7 @@ Please provide more details about the partnership program. Thank you!`;
               initial={{ opacity: 0, scale: 0.8 }}
               whileInView={{ opacity: 1, scale: 1 }}
               transition={{ duration: 0.6, delay: 0.2 }}
-              viewport={{ once: false, amount: 0.3 }}
+              viewport={{ once: true, amount: 0.3 }}
             >
               Transparent Setup. Fast ROI.
             </motion.h3>
@@ -716,7 +716,7 @@ Please provide more details about the partnership program. Thank you!`;
               initial={{ opacity: 0 }}
               whileInView={{ opacity: 1 }}
               transition={{ duration: 0.6, delay: 0.3 }}
-              viewport={{ once: false, amount: 0.3 }}
+              viewport={{ once: true, amount: 0.3 }}
             >
               The Flagship Studio
             </motion.p>
@@ -726,7 +726,7 @@ Please provide more details about the partnership program. Thank you!`;
               initial={{ opacity: 0, scale: 0.8 }}
               whileInView={{ opacity: 1, scale: 1 }}
               transition={{ duration: 0.6, delay: 0.4 }}
-              viewport={{ once: false, amount: 0.3 }}
+              viewport={{ once: true, amount: 0.3 }}
               whileHover={{ scale: 1.05 }}
             >
               Total Project Cost: ₹12.25L (All-inclusive)
@@ -738,7 +738,7 @@ Please provide more details about the partnership program. Thank you!`;
             initial={{ opacity: 0, scale: 0.95 }}
             whileInView={{ opacity: 1, scale: 1 }}
             transition={{ duration: 0.6, delay: 0.2 }}
-            viewport={{ once: false, amount: 0.3 }}
+            viewport={{ once: true, amount: 0.3 }}
           >
             <div className="space-y-2 sm:space-y-3">
               {[
@@ -774,7 +774,7 @@ Please provide more details about the partnership program. Thank you!`;
                   initial={{ opacity: 0, x: -30 }}
                   whileInView={{ opacity: 1, x: 0 }}
                   transition={{ duration: 0.5, delay: 0.3 + idx * 0.1 }}
-                  viewport={{ once: false, amount: 0.3 }}
+                  viewport={{ once: true, amount: 0.3 }}
                   whileHover={{ x: 10, boxShadow: "0 20px 40px -10px rgba(0, 167, 157, 0.2)" }}
                 >
                   <div className="flex items-start sm:items-center justify-between gap-2 sm:gap-3 mb-2 flex-wrap sm:flex-nowrap">
@@ -789,7 +789,7 @@ Please provide more details about the partnership program. Thank you!`;
                       initial={{ opacity: 0, scale: 0.8 }}
                       whileInView={{ opacity: 1, scale: 1 }}
                       transition={{ duration: 0.5, delay: 0.4 + idx * 0.1 }}
-                      viewport={{ once: false, amount: 0.3 }}
+                      viewport={{ once: true, amount: 0.3 }}
                     >
                       {item.amount}
                     </motion.span>
@@ -800,7 +800,7 @@ Please provide more details about the partnership program. Thank you!`;
                     initial={{ width: 0 }}
                     whileInView={{ width: "100%" }}
                     transition={{ duration: 0.8, delay: 0.5 + idx * 0.1 }}
-                    viewport={{ once: false, amount: 0.3 }}
+                    viewport={{ once: true, amount: 0.3 }}
                   />
                 </motion.div>
               ))}
@@ -818,14 +818,14 @@ Please provide more details about the partnership program. Thank you!`;
             initial={{ opacity: 0, y: 30 }}
             whileInView={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.7 }}
-            viewport={{ once: false, amount: 0.3 }}
+            viewport={{ once: true, amount: 0.3 }}
           >
             <motion.h2
               className="text-primary text-center text-4xl sm:text-5xl md:text-6xl font-black mb-6"
               initial={{ opacity: 0, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.6 }}
-              viewport={{ once: false, amount: 0.3 }}
+              viewport={{ once: true, amount: 0.3 }}
             >
               Revenue & Profitability
             </motion.h2>
@@ -835,7 +835,7 @@ Please provide more details about the partnership program. Thank you!`;
               initial={{ opacity: 0, scale: 0.8 }}
               whileInView={{ opacity: 1, scale: 1 }}
               transition={{ duration: 0.6, delay: 0.2 }}
-              viewport={{ once: false, amount: 0.3 }}
+              viewport={{ once: true, amount: 0.3 }}
             >
               <motion.div className="h-1 flex-1 max-w-[80px] bg-gradient-to-r from-transparent to-accent rounded-full" />
               <h3 className="text-accent font-black text-2xl sm:text-3xl md:text-4xl whitespace-nowrap">
@@ -849,7 +849,7 @@ Please provide more details about the partnership program. Thank you!`;
               initial={{ opacity: 0 }}
               whileInView={{ opacity: 1 }}
               transition={{ duration: 0.6, delay: 0.3 }}
-              viewport={{ once: false, amount: 0.3 }}
+              viewport={{ once: true, amount: 0.3 }}
             >
               The Bottom Line
             </motion.p>
@@ -860,7 +860,7 @@ Please provide more details about the partnership program. Thank you!`;
             initial={{ opacity: 0 }}
             whileInView={{ opacity: 1 }}
             transition={{ duration: 0.6, delay: 0.2 }}
-            viewport={{ once: false, amount: 0.3 }}
+            viewport={{ once: true, amount: 0.3 }}
           >
             {/* Two Column Layout for P&L and ROI */}
             <div className="grid grid-cols-1 lg:grid-cols-2 gap-4 sm:gap-6 md:gap-8">
@@ -870,7 +870,7 @@ Please provide more details about the partnership program. Thank you!`;
                 initial={{ opacity: 0, y: 40 }}
                 whileInView={{ opacity: 1, y: 0 }}
                 transition={{ duration: 0.7, delay: 0.3 }}
-                viewport={{ once: false, amount: 0.3 }}
+                viewport={{ once: true, amount: 0.3 }}
               >
                 <div className="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-2 sm:gap-4 mb-6 sm:mb-8">
                   <motion.h4
@@ -878,7 +878,7 @@ Please provide more details about the partnership program. Thank you!`;
                     initial={{ opacity: 0, x: -20 }}
                     whileInView={{ opacity: 1, x: 0 }}
                     transition={{ duration: 0.6, delay: 0.35 }}
-                    viewport={{ once: false, amount: 0.3 }}
+                    viewport={{ once: true, amount: 0.3 }}
                   >
                     Monthly P&L
                   </motion.h4>
@@ -887,7 +887,7 @@ Please provide more details about the partnership program. Thank you!`;
                     initial={{ opacity: 0 }}
                     whileInView={{ opacity: 1 }}
                     transition={{ duration: 0.6, delay: 0.4 }}
-                    viewport={{ once: false, amount: 0.3 }}
+                    viewport={{ once: true, amount: 0.3 }}
                   >
                     Conservative
                   </motion.span>
@@ -904,7 +904,7 @@ Please provide more details about the partnership program. Thank you!`;
                       initial={{ opacity: 0, x: -20 }}
                       whileInView={{ opacity: 1, x: 0 }}
                       transition={{ duration: 0.6, delay: 0.4 + idx * 0.1 }}
-                      viewport={{ once: false, amount: 0.3 }}
+                      viewport={{ once: true, amount: 0.3 }}
                     >
                       <div className="flex items-center justify-between gap-2 flex-wrap sm:flex-nowrap">
                         <span className="text-foreground font-semibold text-xs sm:text-base">{item.label}</span>
@@ -913,7 +913,7 @@ Please provide more details about the partnership program. Thank you!`;
                           initial={{ opacity: 0, scale: 0.5 }}
                           whileInView={{ opacity: 1, scale: 1 }}
                           transition={{ type: "spring", stiffness: 200, delay: 0.45 + idx * 0.1 }}
-                          viewport={{ once: false, amount: 0.3 }}
+                          viewport={{ once: true, amount: 0.3 }}
                         >
                           {item.value}
                         </motion.span>
@@ -931,7 +931,7 @@ Please provide more details about the partnership program. Thank you!`;
                   initial={{ opacity: 0, y: 20 }}
                   whileInView={{ opacity: 1, y: 0 }}
                   transition={{ duration: 0.6, delay: 0.65 }}
-                  viewport={{ once: false, amount: 0.3 }}
+                  viewport={{ once: true, amount: 0.3 }}
                   whileHover={{ scale: 1.02 }}
                 >
                   <p className="text-xs sm:text-sm font-semibold opacity-90 mb-1 sm:mb-2">Annual Net Profit</p>
@@ -940,7 +940,7 @@ Please provide more details about the partnership program. Thank you!`;
                     initial={{ scale: 0.5 }}
                     whileInView={{ scale: 1 }}
                     transition={{ type: "spring", stiffness: 200, delay: 0.7 }}
-                    viewport={{ once: false, amount: 0.3 }}
+                    viewport={{ once: true, amount: 0.3 }}
                   >
                     ₹3.8L - ₹5.5L
                   </motion.p>
@@ -953,7 +953,7 @@ Please provide more details about the partnership program. Thank you!`;
                 initial={{ opacity: 0, y: 40 }}
                 whileInView={{ opacity: 1, y: 0 }}
                 transition={{ duration: 0.7, delay: 0.4 }}
-                viewport={{ once: false, amount: 0.3 }}
+                viewport={{ once: true, amount: 0.3 }}
               >
                 {/* Dollar icon watermark */}
                 <motion.div
@@ -961,7 +961,7 @@ Please provide more details about the partnership program. Thank you!`;
                   initial={{ opacity: 0, scale: 0 }}
                   whileInView={{ opacity: 1, scale: 1 }}
                   transition={{ duration: 0.6, delay: 0.5 }}
-                  viewport={{ once: false, amount: 0.3 }}
+                  viewport={{ once: true, amount: 0.3 }}
                 >
                   $
                 </motion.div>
@@ -971,7 +971,7 @@ Please provide more details about the partnership program. Thank you!`;
                   initial={{ opacity: 0, x: -20 }}
                   whileInView={{ opacity: 1, x: 0 }}
                   transition={{ duration: 0.6, delay: 0.45 }}
-                  viewport={{ once: false, amount: 0.3 }}
+                  viewport={{ once: true, amount: 0.3 }}
                 >
                   ROI Period
                 </motion.h4>
@@ -982,7 +982,7 @@ Please provide more details about the partnership program. Thank you!`;
                     initial={{ opacity: 0, scale: 0.6 }}
                     whileInView={{ opacity: 1, scale: 1 }}
                     transition={{ type: "spring", stiffness: 150, delay: 0.5 }}
-                    viewport={{ once: false, amount: 0.3 }}
+                    viewport={{ once: true, amount: 0.3 }}
                   >
                     <p className="font-black text-2xl sm:text-3xl md:text-4xl text-primary leading-tight">
                       32-36
@@ -995,7 +995,7 @@ Please provide more details about the partnership program. Thank you!`;
                     initial={{ opacity: 0 }}
                     whileInView={{ opacity: 1 }}
                     transition={{ duration: 0.6, delay: 0.55 }}
-                    viewport={{ once: false, amount: 0.3 }}
+                    viewport={{ once: true, amount: 0.3 }}
                   >
                     <motion.div
                       className="w-2 h-2 bg-accent rounded-full"
@@ -1016,14 +1016,14 @@ Please provide more details about the partnership program. Thank you!`;
               initial={{ opacity: 0, y: 40 }}
               whileInView={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.7, delay: 0.5 }}
-              viewport={{ once: false, amount: 0.3 }}
+              viewport={{ once: true, amount: 0.3 }}
             >
               <motion.div
                 className="flex items-start gap-3"
                 initial={{ opacity: 0, x: -20 }}
                 whileInView={{ opacity: 1, x: 0 }}
                 transition={{ duration: 0.6, delay: 0.55 }}
-                viewport={{ once: false, amount: 0.3 }}
+                viewport={{ once: true, amount: 0.3 }}
               >
                 <motion.span
                   className="text-2xl flex-shrink-0 mt-1"
@@ -1039,7 +1039,7 @@ Please provide more details about the partnership program. Thank you!`;
                     initial={{ opacity: 0 }}
                     whileInView={{ opacity: 1 }}
                     transition={{ duration: 0.6, delay: 0.6 }}
-                    viewport={{ once: false, amount: 0.3 }}
+                    viewport={{ once: true, amount: 0.3 }}
                   >
                     Selling just{" "}
                     <motion.span
@@ -1067,7 +1067,7 @@ Please provide more details about the partnership program. Thank you!`;
             initial={{ opacity: 0, y: 30 }}
             whileInView={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.7 }}
-            viewport={{ once: false, amount: 0.3 }}
+            viewport={{ once: true, amount: 0.3 }}
           >
             {/* Header with Decorations */}
             <motion.div
@@ -1075,7 +1075,7 @@ Please provide more details about the partnership program. Thank you!`;
               initial={{ opacity: 0, y: 30 }}
               whileInView={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.7 }}
-              viewport={{ once: false, amount: 0.3 }}
+              viewport={{ once: true, amount: 0.3 }}
             >
               {/* Decorative Badge */}
               <motion.div
@@ -1083,7 +1083,7 @@ Please provide more details about the partnership program. Thank you!`;
                 initial={{ opacity: 0, scale: 0.8 }}
                 whileInView={{ opacity: 1, scale: 1 }}
                 transition={{ duration: 0.5 }}
-                viewport={{ once: false, amount: 0.3 }}
+                viewport={{ once: true, amount: 0.3 }}
               >
                 <div className="px-4 py-2 bg-accent/15 border-2 border-accent rounded-full">
                   <span className="text-accent font-bold text-xs sm:text-sm tracking-widest uppercase">✨ Strategic Selection</span>
@@ -1096,14 +1096,14 @@ Please provide more details about the partnership program. Thank you!`;
                 initial={{ opacity: 0 }}
                 whileInView={{ opacity: 1 }}
                 transition={{ duration: 0.6, delay: 0.2 }}
-                viewport={{ once: false, amount: 0.3 }}
+                viewport={{ once: true, amount: 0.3 }}
               >
                 <motion.h2
                   className="text-primary text-3xl sm:text-4xl md:text-5xl font-black leading-tight sm:leading-snug"
                   initial={{ opacity: 0, y: 20 }}
                   whileInView={{ opacity: 1, y: 0 }}
                   transition={{ duration: 0.7, delay: 0.1 }}
-                  viewport={{ once: false, amount: 0.3 }}
+                  viewport={{ once: true, amount: 0.3 }}
                 >
                   We Help You Find the{" "}
                   <motion.span
@@ -1111,7 +1111,7 @@ Please provide more details about the partnership program. Thank you!`;
                     initial={{ opacity: 0, scale: 0.8 }}
                     whileInView={{ opacity: 1, scale: 1 }}
                     transition={{ duration: 0.8, delay: 0.3, type: "spring", stiffness: 100 }}
-                    viewport={{ once: false, amount: 0.3 }}
+                    viewport={{ once: true, amount: 0.3 }}
                   >
                     Perfect Location
                     {/* Animated Underline */}
@@ -1120,7 +1120,7 @@ Please provide more details about the partnership program. Thank you!`;
                       initial={{ width: 0 }}
                       whileInView={{ width: "100%" }}
                       transition={{ duration: 0.8, delay: 0.5 }}
-                      viewport={{ once: false, amount: 0.3 }}
+                      viewport={{ once: true, amount: 0.3 }}
                     />
                   </motion.span>
                 </motion.h2>
@@ -1132,21 +1132,21 @@ Please provide more details about the partnership program. Thank you!`;
                 initial={{ opacity: 0 }}
                 whileInView={{ opacity: 1 }}
                 transition={{ duration: 0.6, delay: 0.4 }}
-                viewport={{ once: false, amount: 0.3 }}
+                viewport={{ once: true, amount: 0.3 }}
               >
                 <motion.div
                   className="h-1 w-8 sm:w-12 bg-gradient-to-r from-transparent to-accent rounded-full"
                   initial={{ width: 0 }}
                   whileInView={{ width: "auto" }}
                   transition={{ duration: 0.6, delay: 0.6 }}
-                  viewport={{ once: false, amount: 0.3 }}
+                  viewport={{ once: true, amount: 0.3 }}
                 />
                 <motion.span
                   className="text-accent font-bold text-lg sm:text-xl"
                   initial={{ opacity: 0, scale: 0 }}
                   whileInView={{ opacity: 1, scale: 1 }}
                   transition={{ duration: 0.5, delay: 0.7 }}
-                  viewport={{ once: false, amount: 0.3 }}
+                  viewport={{ once: true, amount: 0.3 }}
                   animate={{ rotate: [0, 5, -5, 0] }}
                   whileHover={{ rotate: [0, 10, -10, 0] }}
                 >
@@ -1157,7 +1157,7 @@ Please provide more details about the partnership program. Thank you!`;
                   initial={{ width: 0 }}
                   whileInView={{ width: "auto" }}
                   transition={{ duration: 0.6, delay: 0.6 }}
-                  viewport={{ once: false, amount: 0.3 }}
+                  viewport={{ once: true, amount: 0.3 }}
                 />
               </motion.div>
             </motion.div>
@@ -1168,7 +1168,7 @@ Please provide more details about the partnership program. Thank you!`;
               initial={{ opacity: 0, scale: 0.95 }}
               whileInView={{ opacity: 1, scale: 1 }}
               transition={{ duration: 0.7, delay: 0.2 }}
-              viewport={{ once: false, amount: 0.3 }}
+              viewport={{ once: true, amount: 0.3 }}
               whileHover={{ borderColor: "rgba(0, 167, 157, 0.6)" }}
             >
               <div className="space-y-8">
@@ -1177,7 +1177,7 @@ Please provide more details about the partnership program. Thank you!`;
                   initial={{ opacity: 0, y: 20 }}
                   whileInView={{ opacity: 1, y: 0 }}
                   transition={{ duration: 0.6, delay: 0.3 }}
-                  viewport={{ once: false, amount: 0.3 }}
+                  viewport={{ once: true, amount: 0.3 }}
                   className="p-6 bg-gradient-to-r from-accent/10 to-accent/5 rounded-xl border-l-4 border-accent"
                 >
                   <h3 className="text-primary font-bold text-xl mb-3 flex items-center gap-2">
@@ -1197,7 +1197,7 @@ Please provide more details about the partnership program. Thank you!`;
                   initial={{ opacity: 0, y: 20 }}
                   whileInView={{ opacity: 1, y: 0 }}
                   transition={{ duration: 0.6, delay: 0.4 }}
-                  viewport={{ once: false, amount: 0.3 }}
+                  viewport={{ once: true, amount: 0.3 }}
                   className="p-6 bg-gradient-to-r from-blue-50/60 to-blue-50/30 rounded-xl border-l-4 border-blue-500"
                 >
                   <h3 className="text-primary font-bold text-xl mb-3 flex items-center gap-2">
@@ -1222,7 +1222,7 @@ Please provide more details about the partnership program. Thank you!`;
                   initial={{ opacity: 0, y: 20 }}
                   whileInView={{ opacity: 1, y: 0 }}
                   transition={{ duration: 0.6, delay: 0.5 }}
-                  viewport={{ once: false, amount: 0.3 }}
+                  viewport={{ once: true, amount: 0.3 }}
                   className="p-6 bg-gradient-to-r from-green-50/60 to-green-50/30 rounded-xl border-l-4 border-green-500"
                 >
                   <h3 className="text-primary font-bold text-xl mb-4 flex items-center gap-2">
@@ -1250,7 +1250,7 @@ Please provide more details about the partnership program. Thank you!`;
                         initial={{ opacity: 0, x: -20 }}
                         whileInView={{ opacity: 1, x: 0 }}
                         transition={{ duration: 0.5, delay: 0.6 + idx * 0.1 }}
-                        viewport={{ once: false, amount: 0.3 }}
+                        viewport={{ once: true, amount: 0.3 }}
                       >
                         <span className="text-green-600 font-bold text-xl flex-shrink-0">✓</span>
                         <div>
@@ -1277,14 +1277,14 @@ Please provide more details about the partnership program. Thank you!`;
             initial={{ opacity: 0, y: 30 }}
             whileInView={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.7 }}
-            viewport={{ once: false, amount: 0.3 }}
+            viewport={{ once: true, amount: 0.3 }}
           >
             <motion.div
               className="inline-block"
               initial={{ opacity: 0, scale: 0.8 }}
               whileInView={{ opacity: 1, scale: 1 }}
               transition={{ duration: 0.5 }}
-              viewport={{ once: false, amount: 0.3 }}
+              viewport={{ once: true, amount: 0.3 }}
             >
               <div className="px-4 py-2 bg-blue-100/60 border-2 border-blue-400 rounded-full">
                 <span className="text-blue-700 font-bold text-xs sm:text-sm tracking-widest uppercase">🔧 Technology</span>
@@ -1296,7 +1296,7 @@ Please provide more details about the partnership program. Thank you!`;
               initial={{ opacity: 0, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.7, delay: 0.1 }}
-              viewport={{ once: false, amount: 0.3 }}
+              viewport={{ once: true, amount: 0.3 }}
             >
               Powered by{" "}
               <motion.span
@@ -1304,7 +1304,7 @@ Please provide more details about the partnership program. Thank you!`;
                 initial={{ opacity: 0, scale: 0.8 }}
                 whileInView={{ opacity: 1, scale: 1 }}
                 transition={{ duration: 0.8, delay: 0.3, type: "spring", stiffness: 100 }}
-                viewport={{ once: false, amount: 0.3 }}
+                viewport={{ once: true, amount: 0.3 }}
               >
                 World-Class Technology
                 <motion.div
@@ -1312,7 +1312,7 @@ Please provide more details about the partnership program. Thank you!`;
                   initial={{ width: 0 }}
                   whileInView={{ width: "100%" }}
                   transition={{ duration: 0.8, delay: 0.5 }}
-                  viewport={{ once: false, amount: 0.3 }}
+                  viewport={{ once: true, amount: 0.3 }}
                 />
               </motion.span>
             </motion.h2>
@@ -1322,7 +1322,7 @@ Please provide more details about the partnership program. Thank you!`;
               initial={{ opacity: 0 }}
               whileInView={{ opacity: 1 }}
               transition={{ duration: 0.6, delay: 0.2 }}
-              viewport={{ once: false, amount: 0.3 }}
+              viewport={{ once: true, amount: 0.3 }}
             >
               We don't just wash; we restore using industrial-grade equipment and premium products
             </motion.p>
@@ -1336,7 +1336,7 @@ Please provide more details about the partnership program. Thank you!`;
               initial={{ opacity: 0, x: -30 }}
               whileInView={{ opacity: 1, x: 0 }}
               transition={{ duration: 0.7, delay: 0.2 }}
-              viewport={{ once: false, amount: 0.3 }}
+              viewport={{ once: true, amount: 0.3 }}
               whileHover={{ borderColor: "rgba(59, 130, 246, 0.8)", scale: 1.02 }}
             >
               <motion.div
@@ -1351,7 +1351,7 @@ Please provide more details about the partnership program. Thank you!`;
                   initial={{ opacity: 0, scale: 0.8 }}
                   whileInView={{ opacity: 1, scale: 1 }}
                   transition={{ duration: 0.5, delay: 0.3 }}
-                  viewport={{ once: false, amount: 0.3 }}
+                  viewport={{ once: true, amount: 0.3 }}
                 >
                   <span className="text-2xl">⚙️</span>
                   <h3 className="text-primary font-bold text-xl">Industrial Machines</h3>
@@ -1362,7 +1362,7 @@ Please provide more details about the partnership program. Thank you!`;
                   initial={{ opacity: 0, y: 10 }}
                   whileInView={{ opacity: 1, y: 0 }}
                   transition={{ duration: 0.6, delay: 0.4 }}
-                  viewport={{ once: false, amount: 0.3 }}
+                  viewport={{ once: true, amount: 0.3 }}
                   whileHover={{ backgroundColor: "rgba(226, 232, 240, 1)" }}
                 >
                   <p className="text-foreground font-semibold">
@@ -1381,7 +1381,7 @@ Please provide more details about the partnership program. Thank you!`;
               initial={{ opacity: 0, x: -30 }}
               whileInView={{ opacity: 1, x: 0 }}
               transition={{ duration: 0.7, delay: 0.35 }}
-              viewport={{ once: false, amount: 0.3 }}
+              viewport={{ once: true, amount: 0.3 }}
               whileHover={{ borderColor: "rgba(168, 85, 247, 0.8)", scale: 1.02 }}
             >
               <motion.div
@@ -1396,7 +1396,7 @@ Please provide more details about the partnership program. Thank you!`;
                   initial={{ opacity: 0, scale: 0.8 }}
                   whileInView={{ opacity: 1, scale: 1 }}
                   transition={{ duration: 0.5, delay: 0.45 }}
-                  viewport={{ once: false, amount: 0.3 }}
+                  viewport={{ once: true, amount: 0.3 }}
                 >
                   <span className="text-2xl">🧪</span>
                   <h3 className="text-primary font-bold text-xl">Premium Chemicals</h3>
@@ -1407,7 +1407,7 @@ Please provide more details about the partnership program. Thank you!`;
                   initial={{ opacity: 0 }}
                   whileInView={{ opacity: 1 }}
                   transition={{ duration: 0.6, delay: 0.5 }}
-                  viewport={{ once: false, amount: 0.3 }}
+                  viewport={{ once: true, amount: 0.3 }}
                 >
                   {[
                     { brand: "Mafra", desc: "Premium Italian detailing solutions" },
@@ -1419,7 +1419,7 @@ Please provide more details about the partnership program. Thank you!`;
                       initial={{ opacity: 0, x: -20 }}
                       whileInView={{ opacity: 1, x: 0 }}
                       transition={{ duration: 0.5, delay: 0.55 + idx * 0.1 }}
-                      viewport={{ once: false, amount: 0.3 }}
+                      viewport={{ once: true, amount: 0.3 }}
                       whileHover={{ backgroundColor: "rgba(243, 232, 255, 1)", x: 5 }}
                     >
                       <p className="text-foreground font-semibold">{item.brand}</p>
@@ -1436,7 +1436,7 @@ Please provide more details about the partnership program. Thank you!`;
               initial={{ opacity: 0, x: -30 }}
               whileInView={{ opacity: 1, x: 0 }}
               transition={{ duration: 0.7, delay: 0.5 }}
-              viewport={{ once: false, amount: 0.3 }}
+              viewport={{ once: true, amount: 0.3 }}
               whileHover={{ borderColor: "rgba(34, 197, 94, 0.8)", scale: 1.02 }}
             >
               <motion.div
@@ -1451,7 +1451,7 @@ Please provide more details about the partnership program. Thank you!`;
                   initial={{ opacity: 0, scale: 0.8 }}
                   whileInView={{ opacity: 1, scale: 1 }}
                   transition={{ duration: 0.5, delay: 0.6 }}
-                  viewport={{ once: false, amount: 0.3 }}
+                  viewport={{ once: true, amount: 0.3 }}
                 >
                   <span className="text-2xl">🛠️</span>
                   <h3 className="text-primary font-bold text-xl">Specialty Tools</h3>
@@ -1462,7 +1462,7 @@ Please provide more details about the partnership program. Thank you!`;
                   initial={{ opacity: 0, y: 10 }}
                   whileInView={{ opacity: 1, y: 0 }}
                   transition={{ duration: 0.6, delay: 0.65 }}
-                  viewport={{ once: false, amount: 0.3 }}
+                  viewport={{ once: true, amount: 0.3 }}
                   whileHover={{ backgroundColor: "rgba(240, 253, 244, 1)" }}
                 >
                   <p className="text-foreground font-semibold mb-2">Advanced Equipment Suite</p>
@@ -1478,7 +1478,7 @@ Please provide more details about the partnership program. Thank you!`;
                         initial={{ opacity: 0, x: -20 }}
                         whileInView={{ opacity: 1, x: 0 }}
                         transition={{ duration: 0.5, delay: 0.7 + idx * 0.08 }}
-                        viewport={{ once: false, amount: 0.3 }}
+                        viewport={{ once: true, amount: 0.3 }}
                       >
                         <span className="text-green-600 font-bold flex-shrink-0">✓</span>
                         <span>{tool}</span>
@@ -1496,7 +1496,7 @@ Please provide more details about the partnership program. Thank you!`;
             initial={{ opacity: 0, y: 30 }}
             whileInView={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.7, delay: 0.1 }}
-            viewport={{ once: false, amount: 0.3 }}
+            viewport={{ once: true, amount: 0.3 }}
           >
             <GsapMarketingBackground className="opacity-80" />
             {/* Section Header */}
@@ -1506,7 +1506,7 @@ Please provide more details about the partnership program. Thank you!`;
                 initial={{ opacity: 0, y: 20 }}
                 whileInView={{ opacity: 1, y: 0 }}
                 transition={{ duration: 0.6 }}
-                viewport={{ once: false, amount: 0.3 }}
+                viewport={{ once: true, amount: 0.3 }}
               >
                 How We Drive Your Traffic
               </motion.h3>
@@ -1516,7 +1516,7 @@ Please provide more details about the partnership program. Thank you!`;
                 initial={{ opacity: 0, scale: 0.8 }}
                 whileInView={{ opacity: 1, scale: 1 }}
                 transition={{ duration: 0.5, delay: 0.1 }}
-                viewport={{ once: false, amount: 0.3 }}
+                viewport={{ once: true, amount: 0.3 }}
               >
                 <div className="px-4 py-2 bg-orange-100/60 border-2 border-orange-400 rounded-full">
                   <span className="text-orange-700 font-bold text-sm tracking-widest uppercase">🚀 Marketing</span>
@@ -1530,7 +1530,7 @@ Please provide more details about the partnership program. Thank you!`;
               initial={{ opacity: 0, scale: 0.95 }}
               whileInView={{ opacity: 1, scale: 1 }}
               transition={{ duration: 0.7, delay: 0.2 }}
-              viewport={{ once: false, amount: 0.3 }}
+              viewport={{ once: true, amount: 0.3 }}
               whileHover={{ borderColor: "rgba(234, 88, 12, 0.8)", scale: 1.02 }}
             >
               <motion.div
@@ -1545,7 +1545,7 @@ Please provide more details about the partnership program. Thank you!`;
                   initial={{ opacity: 0, y: 10 }}
                   whileInView={{ opacity: 1, y: 0 }}
                   transition={{ duration: 0.6, delay: 0.3 }}
-                  viewport={{ once: false, amount: 0.3 }}
+                  viewport={{ once: true, amount: 0.3 }}
                   className="space-y-2"
                 >
                   <h4 className="text-primary font-black text-2xl md:text-3xl">
@@ -1555,7 +1555,7 @@ Please provide more details about the partnership program. Thank you!`;
                       initial={{ opacity: 0, scale: 0.8 }}
                       whileInView={{ opacity: 1, scale: 1 }}
                       transition={{ duration: 0.8, delay: 0.4, type: "spring", stiffness: 100 }}
-                      viewport={{ once: false, amount: 0.3 }}
+                      viewport={{ once: true, amount: 0.3 }}
                     >
                       100+ Customers in 48 Hours
                     </motion.span>
@@ -1568,7 +1568,7 @@ Please provide more details about the partnership program. Thank you!`;
                   initial={{ opacity: 0, x: -20 }}
                   whileInView={{ opacity: 1, x: 0 }}
                   transition={{ duration: 0.6, delay: 0.35 }}
-                  viewport={{ once: false, amount: 0.3 }}
+                  viewport={{ once: true, amount: 0.3 }}
                   whileHover={{ backgroundColor: "rgba(255, 237, 213, 1)" }}
                 >
                   <p className="text-foreground font-bold text-lg italic">
@@ -1582,14 +1582,14 @@ Please provide more details about the partnership program. Thank you!`;
                   initial={{ opacity: 0 }}
                   whileInView={{ opacity: 1 }}
                   transition={{ duration: 0.6, delay: 0.4 }}
-                  viewport={{ once: false, amount: 0.3 }}
+                  viewport={{ once: true, amount: 0.3 }}
                 >
                   <motion.p
                     className="text-foreground leading-relaxed"
                     initial={{ opacity: 0, y: 10 }}
                     whileInView={{ opacity: 1, y: 0 }}
                     transition={{ duration: 0.6, delay: 0.45 }}
-                    viewport={{ once: false, amount: 0.3 }}
+                    viewport={{ once: true, amount: 0.3 }}
                   >
                     To ensure your studio is profitable from month one, we execute our signature <motion.span
                       className="font-bold text-orange-600"
@@ -1603,7 +1603,7 @@ Please provide more details about the partnership program. Thank you!`;
                     initial={{ opacity: 0, scale: 0.9 }}
                     whileInView={{ opacity: 1, scale: 1 }}
                     transition={{ duration: 0.6, delay: 0.5 }}
-                    viewport={{ once: false, amount: 0.3 }}
+                    viewport={{ once: true, amount: 0.3 }}
                     whileHover={{ scale: 1.05, borderColor: "rgba(234, 88, 12, 0.9)" }}
                   >
                     <p className="text-foreground font-bold text-lg text-center">
@@ -1627,7 +1627,7 @@ Please provide more details about the partnership program. Thank you!`;
                     initial={{ opacity: 0, x: -20 }}
                     whileInView={{ opacity: 1, x: 0 }}
                     transition={{ duration: 0.6, delay: 0.55 }}
-                    viewport={{ once: false, amount: 0.3 }}
+                    viewport={{ once: true, amount: 0.3 }}
                     whileHover={{ backgroundColor: "rgba(226, 239, 250, 1)" }}
                   >
                     <p className="text-foreground font-semibold mb-2">💡 The Strategy:</p>
@@ -1645,7 +1645,7 @@ Please provide more details about the partnership program. Thank you!`;
                     initial={{ opacity: 0 }}
                     whileInView={{ opacity: 1 }}
                     transition={{ duration: 0.6, delay: 0.6 }}
-                    viewport={{ once: false, amount: 0.3 }}
+                    viewport={{ once: true, amount: 0.3 }}
                   >
                     {[
                       "Rapid customer acquisition during launch week",
@@ -1659,7 +1659,7 @@ Please provide more details about the partnership program. Thank you!`;
                         initial={{ opacity: 0, x: -20 }}
                         whileInView={{ opacity: 1, x: 0 }}
                         transition={{ duration: 0.5, delay: 0.65 + idx * 0.08 }}
-                        viewport={{ once: false, amount: 0.3 }}
+                        viewport={{ once: true, amount: 0.3 }}
                       >
                         <span className="text-orange-600 font-bold flex-shrink-0 text-lg">✓</span>
                         <span className="text-foreground">{point}</span>
@@ -1682,7 +1682,7 @@ Please provide more details about the partnership program. Thank you!`;
             initial={{ opacity: 0, y: 30 }}
             whileInView={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.7 }}
-            viewport={{ once: false, amount: 0.3 }}
+            viewport={{ once: true, amount: 0.3 }}
           >
             {/* Card */}
             <motion.div
@@ -1690,7 +1690,7 @@ Please provide more details about the partnership program. Thank you!`;
               initial={{ opacity: 0, scale: 0.95 }}
               whileInView={{ opacity: 1, scale: 1 }}
               transition={{ duration: 0.7, delay: 0.2 }}
-              viewport={{ once: false, amount: 0.3 }}
+              viewport={{ once: true, amount: 0.3 }}
               whileHover={{ borderColor: "rgba(0, 167, 157, 0.8)" }}
             >
               {/* Decorative background */}
@@ -1707,14 +1707,14 @@ Please provide more details about the partnership program. Thank you!`;
                   initial={{ opacity: 0, y: 20 }}
                   whileInView={{ opacity: 1, y: 0 }}
                   transition={{ duration: 0.6, delay: 0.3 }}
-                  viewport={{ once: false, amount: 0.3 }}
+                  viewport={{ once: true, amount: 0.3 }}
                 >
                   <motion.div
                     className="inline-block"
                     initial={{ opacity: 0, scale: 0.8 }}
                     whileInView={{ opacity: 1, scale: 1 }}
                     transition={{ duration: 0.5, delay: 0.25 }}
-                    viewport={{ once: false, amount: 0.3 }}
+                    viewport={{ once: true, amount: 0.3 }}
                   >
                     <div className="px-4 py-2 bg-accent/15 border-2 border-accent rounded-full">
                       <span className="text-accent font-bold text-xs sm:text-sm tracking-widest uppercase">✨ Partnership</span>
@@ -1726,7 +1726,7 @@ Please provide more details about the partnership program. Thank you!`;
                     initial={{ opacity: 0, y: 20 }}
                     whileInView={{ opacity: 1, y: 0 }}
                     transition={{ duration: 0.7, delay: 0.3 }}
-                    viewport={{ once: false, amount: 0.3 }}
+                    viewport={{ once: true, amount: 0.3 }}
                   >
                     Become a Kaarwash24 Partner
                   </motion.h2>
@@ -1736,7 +1736,7 @@ Please provide more details about the partnership program. Thank you!`;
                     initial={{ opacity: 0, y: 20 }}
                     whileInView={{ opacity: 1, y: 0 }}
                     transition={{ duration: 0.7, delay: 0.4 }}
-                    viewport={{ once: false, amount: 0.3 }}
+                    viewport={{ once: true, amount: 0.3 }}
                   >
                     Join the Kaarwash24 family for zero-hassle setup with a brand that understands the Indian car enthusiast's mindset.
                   </motion.p>
@@ -1749,7 +1749,7 @@ Please provide more details about the partnership program. Thank you!`;
                   initial={{ opacity: 0 }}
                   whileInView={{ opacity: 1 }}
                   transition={{ duration: 0.6, delay: 0.4 }}
-                  viewport={{ once: false, amount: 0.3 }}
+                  viewport={{ once: true, amount: 0.3 }}
                 >
                   <div className="grid grid-cols-1 lg:grid-cols-2 gap-4 sm:gap-5">
                     {/* Name Field */}
@@ -1757,7 +1757,7 @@ Please provide more details about the partnership program. Thank you!`;
                       initial={{ opacity: 0, y: 20, scale: 0.95 }}
                       whileInView={{ opacity: 1, y: 0, scale: 1 }}
                       transition={{ duration: 0.5, delay: 0.45, type: "spring", stiffness: 100 }}
-                      viewport={{ once: false, amount: 0.3 }}
+                      viewport={{ once: true, amount: 0.3 }}
                       whileHover={{ scale: 1.02, y: -5 }}
                       className="group"
                     >
@@ -1792,7 +1792,7 @@ Please provide more details about the partnership program. Thank you!`;
                       initial={{ opacity: 0, y: 20, scale: 0.95 }}
                       whileInView={{ opacity: 1, y: 0, scale: 1 }}
                       transition={{ duration: 0.5, delay: 0.5, type: "spring", stiffness: 100 }}
-                      viewport={{ once: false, amount: 0.3 }}
+                      viewport={{ once: true, amount: 0.3 }}
                       whileHover={{ scale: 1.02, y: -5 }}
                       className="group"
                     >
@@ -1824,7 +1824,7 @@ Please provide more details about the partnership program. Thank you!`;
                       initial={{ opacity: 0, y: 20, scale: 0.95 }}
                       whileInView={{ opacity: 1, y: 0, scale: 1 }}
                       transition={{ duration: 0.5, delay: 0.55, type: "spring", stiffness: 100 }}
-                      viewport={{ once: false, amount: 0.3 }}
+                      viewport={{ once: true, amount: 0.3 }}
                       whileHover={{ scale: 1.02, y: -5 }}
                       className="group"
                     >
@@ -1856,7 +1856,7 @@ Please provide more details about the partnership program. Thank you!`;
                       initial={{ opacity: 0, y: 20, scale: 0.95 }}
                       whileInView={{ opacity: 1, y: 0, scale: 1 }}
                       transition={{ duration: 0.5, delay: 0.6, type: "spring", stiffness: 100 }}
-                      viewport={{ once: false, amount: 0.3 }}
+                      viewport={{ once: true, amount: 0.3 }}
                       whileHover={{ scale: 1.02, y: -5 }}
                       className="group"
                     >
@@ -1904,7 +1904,7 @@ Please provide more details about the partnership program. Thank you!`;
                     initial={{ opacity: 0, y: 20 }}
                     whileInView={{ opacity: 1, y: 0 }}
                     transition={{ duration: 0.5, delay: 0.65 }}
-                    viewport={{ once: false, amount: 0.3 }}
+                    viewport={{ once: true, amount: 0.3 }}
                   >
                     <motion.button
                       type="submit"
@@ -1944,7 +1944,7 @@ Please provide more details about the partnership program. Thank you!`;
                     initial={{ opacity: 0, y: 10 }}
                     whileInView={{ opacity: 1, y: 0 }}
                     transition={{ duration: 0.5, delay: 0.7 }}
-                    viewport={{ once: false, amount: 0.3 }}
+                    viewport={{ once: true, amount: 0.3 }}
                   >
                     ✓ We'll review your profile and get back to you within 24 hours
                   </motion.p>

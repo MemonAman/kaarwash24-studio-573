@@ -254,7 +254,7 @@ Please confirm availability.`;
             initial={{ opacity: 0, y: 30 }}
             whileInView={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.7 }}
-            viewport={{ once: false, amount: 0.3 }}
+            viewport={{ once: true, amount: 0.3 }}
           >
             <h2 className="text-primary text-xl sm:text-2xl md:text-3xl lg:text-4xl font-black mb-3 sm:mb-4 px-2">Direct Contact Details</h2>
             <motion.div
@@ -262,7 +262,7 @@ Please confirm availability.`;
               initial={{ width: 0 }}
               whileInView={{ width: "auto" }}
               transition={{ duration: 0.8, delay: 0.2 }}
-              viewport={{ once: false, amount: 0.3 }}
+              viewport={{ once: true, amount: 0.3 }}
             />
           </motion.div>
 
@@ -273,7 +273,7 @@ Please confirm availability.`;
               initial={{ opacity: 0, x: -30 }}
               whileInView={{ opacity: 1, x: 0 }}
               transition={{ duration: 0.7, delay: 0.2 }}
-              viewport={{ once: false, amount: 0.3 }}
+              viewport={{ once: true, amount: 0.3 }}
             >
               {/* Address Card */}
               <motion.div
@@ -282,7 +282,7 @@ Please confirm availability.`;
                 initial={{ opacity: 0, y: 20 }}
                 whileInView={{ opacity: 1, y: 0 }}
                 transition={{ duration: 0.6, delay: 0.25 }}
-                viewport={{ once: false, amount: 0.3 }}
+                viewport={{ once: true, amount: 0.3 }}
               >
                 <motion.div
                   className="absolute top-0 right-0 w-40 h-40 bg-accent/10 rounded-full blur-3xl"
@@ -322,7 +322,7 @@ Please confirm availability.`;
                 initial={{ opacity: 0, y: 20 }}
                 whileInView={{ opacity: 1, y: 0 }}
                 transition={{ duration: 0.6, delay: 0.35 }}
-                viewport={{ once: false, amount: 0.3 }}
+                viewport={{ once: true, amount: 0.3 }}
               >
                 <motion.div
                   className="absolute inset-0 bg-gradient-to-r from-white/0 via-white/20 to-white/0"
@@ -360,7 +360,7 @@ Please confirm availability.`;
                 initial={{ opacity: 0, y: 20 }}
                 whileInView={{ opacity: 1, y: 0 }}
                 transition={{ duration: 0.6, delay: 0.45 }}
-                viewport={{ once: false, amount: 0.3 }}
+                viewport={{ once: true, amount: 0.3 }}
               >
                 <motion.div
                   className="absolute top-0 right-0 w-40 h-40 bg-green-500/10 rounded-full blur-3xl"
@@ -400,7 +400,7 @@ Please confirm availability.`;
                 initial={{ opacity: 0, y: 20 }}
                 whileInView={{ opacity: 1, y: 0 }}
                 transition={{ duration: 0.6, delay: 0.55 }}
-                viewport={{ once: false, amount: 0.3 }}
+                viewport={{ once: true, amount: 0.3 }}
               >
                 <motion.div
                   className="absolute top-0 right-0 w-40 h-40 bg-purple-500/10 rounded-full blur-3xl"
@@ -436,7 +436,7 @@ Please confirm availability.`;
               initial={{ opacity: 0, x: 30, scale: 0.95 }}
               whileInView={{ opacity: 1, x: 0, scale: 1 }}
               transition={{ duration: 0.7, delay: 0.2, type: "spring", stiffness: 100 }}
-              viewport={{ once: false, amount: 0.3 }}
+              viewport={{ once: true, amount: 0.3 }}
               whileHover={{ borderColor: "rgba(0, 167, 157, 0.4)" }}
             >
               <motion.div
@@ -451,7 +451,7 @@ Please confirm availability.`;
                   initial={{ opacity: 0, y: 10 }}
                   whileInView={{ opacity: 1, y: 0 }}
                   transition={{ duration: 0.5, delay: 0.3 }}
-                  viewport={{ once: false, amount: 0.3 }}
+                  viewport={{ once: true, amount: 0.3 }}
                 >
                   <h2 className="text-primary text-2xl sm:text-3xl font-black mb-2">Send us a Message</h2>
                   <p className="text-muted-foreground text-sm">We'll get back to you as soon as possible</p>
@@ -463,7 +463,7 @@ Please confirm availability.`;
                     initial={{ opacity: 0, y: 15 }}
                     whileInView={{ opacity: 1, y: 0 }}
                     transition={{ duration: 0.5, delay: 0.35 }}
-                    viewport={{ once: false, amount: 0.3 }}
+                    viewport={{ once: true, amount: 0.3 }}
                     className="group"
                   >
                     <label htmlFor="contact-name" className="block text-sm font-semibold text-primary mb-2 group-hover:text-accent transition-colors">
@@ -487,7 +487,7 @@ Please confirm availability.`;
                     initial={{ opacity: 0, y: 15 }}
                     whileInView={{ opacity: 1, y: 0 }}
                     transition={{ duration: 0.5, delay: 0.4 }}
-                    viewport={{ once: false, amount: 0.3 }}
+                    viewport={{ once: true, amount: 0.3 }}
                     className="group"
                   >
                     <label htmlFor="contact-email" className="block text-sm font-semibold text-primary mb-2 group-hover:text-accent transition-colors">
@@ -511,7 +511,7 @@ Please confirm availability.`;
                     initial={{ opacity: 0, y: 15 }}
                     whileInView={{ opacity: 1, y: 0 }}
                     transition={{ duration: 0.5, delay: 0.45 }}
-                    viewport={{ once: false, amount: 0.3 }}
+                    viewport={{ once: true, amount: 0.3 }}
                     className="group"
                   >
                     <label htmlFor="contact-phone" className="block text-sm font-semibold text-primary mb-2 group-hover:text-accent transition-colors">
@@ -535,7 +535,7 @@ Please confirm availability.`;
                     initial={{ opacity: 0, y: 15 }}
                     whileInView={{ opacity: 1, y: 0 }}
                     transition={{ duration: 0.5, delay: 0.5 }}
-                    viewport={{ once: false, amount: 0.3 }}
+                    viewport={{ once: true, amount: 0.3 }}
                     className="group"
                   >
                     <label htmlFor="contact-message" className="block text-sm font-semibold text-primary mb-2 group-hover:text-accent transition-colors">
@@ -561,7 +561,7 @@ Please confirm availability.`;
                     initial={{ opacity: 0, y: 15 }}
                     whileInView={{ opacity: 1, y: 0 }}
                     transition={{ duration: 0.5, delay: 0.55 }}
-                    viewport={{ once: false, amount: 0.3 }}
+                    viewport={{ once: true, amount: 0.3 }}
                     whileHover={{ scale: 1.05 }}
                     whileTap={{ scale: 0.95 }}
                   >
@@ -583,7 +583,7 @@ Please confirm availability.`;
                     initial={{ opacity: 0 }}
                     whileInView={{ opacity: 1 }}
                     transition={{ duration: 0.5, delay: 0.6 }}
-                    viewport={{ once: false, amount: 0.3 }}
+                    viewport={{ once: true, amount: 0.3 }}
                   >
                     ✓ We typically respond within 24 hours
                   </motion.p>
@@ -603,7 +603,7 @@ Please confirm availability.`;
             initial={{ opacity: 0, y: 30 }}
             whileInView={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.7 }}
-            viewport={{ once: false, amount: 0.3 }}
+            viewport={{ once: true, amount: 0.3 }}
           >
             <h2 className="text-primary text-2xl sm:text-3xl md:text-4xl font-black mb-4">Our Studio Location</h2>
             <motion.div
@@ -611,7 +611,7 @@ Please confirm availability.`;
               initial={{ width: 0 }}
               whileInView={{ width: 128 }}
               transition={{ duration: 0.8, delay: 0.2 }}
-              viewport={{ once: false, amount: 0.3 }}
+              viewport={{ once: true, amount: 0.3 }}
             />
           </motion.div>
 
@@ -622,7 +622,7 @@ Please confirm availability.`;
               initial={{ opacity: 0, scale: 0.95 }}
               whileInView={{ opacity: 1, scale: 1 }}
               transition={{ duration: 0.7, delay: 0.2 }}
-              viewport={{ once: false, amount: 0.3 }}
+              viewport={{ once: true, amount: 0.3 }}
               whileHover={{ borderColor: "rgba(0, 167, 157, 0.6)" }}
             >
               <motion.iframe
@@ -637,7 +637,7 @@ Please confirm availability.`;
                 initial={{ opacity: 0 }}
                 whileInView={{ opacity: 1 }}
                 transition={{ duration: 0.8, delay: 0.3 }}
-                viewport={{ once: false, amount: 0.3 }}
+                viewport={{ once: true, amount: 0.3 }}
               />
             </motion.div>
 
@@ -647,7 +647,7 @@ Please confirm availability.`;
               initial={{ opacity: 0, x: 30, scale: 0.95 }}
               whileInView={{ opacity: 1, x: 0, scale: 1 }}
               transition={{ duration: 0.7, delay: 0.2, type: "spring", stiffness: 100 }}
-              viewport={{ once: false, amount: 0.3 }}
+              viewport={{ once: true, amount: 0.3 }}
               whileHover={{ scale: 1.05 }}
             >
               <motion.div
@@ -663,7 +663,7 @@ Please confirm availability.`;
                   initial={{ opacity: 0, y: 10 }}
                   whileInView={{ opacity: 1, y: 0 }}
                   transition={{ duration: 0.5, delay: 0.3 }}
-                  viewport={{ once: false, amount: 0.3 }}
+                  viewport={{ once: true, amount: 0.3 }}
                 >
                   <motion.div
                     className="inline-flex items-center gap-2 px-4 py-2 bg-white/20 rounded-full"
@@ -682,7 +682,7 @@ Please confirm availability.`;
                   initial={{ opacity: 0 }}
                   whileInView={{ opacity: 1 }}
                   transition={{ duration: 0.6, delay: 0.4 }}
-                  viewport={{ once: false, amount: 0.3 }}
+                  viewport={{ once: true, amount: 0.3 }}
                 >
                   <div className="p-4 bg-white/15 rounded-xl backdrop-blur-sm border border-white/20">
                     <div className="flex items-center justify-between mb-2">
@@ -703,7 +703,7 @@ Please confirm availability.`;
                       initial={{ opacity: 0, scale: 0.8 }}
                       whileInView={{ opacity: 1, scale: 1 }}
                       transition={{ duration: 0.5, delay: 0.5 }}
-                      viewport={{ once: false, amount: 0.3 }}
+                      viewport={{ once: true, amount: 0.3 }}
                     >
                       9:00 AM – 8:00 PM
                     </motion.p>
@@ -716,7 +716,7 @@ Please confirm availability.`;
                   initial={{ opacity: 0, y: 10 }}
                   whileInView={{ opacity: 1, y: 0 }}
                   transition={{ duration: 0.6, delay: 0.5 }}
-                  viewport={{ once: false, amount: 0.3 }}
+                  viewport={{ once: true, amount: 0.3 }}
                 >
                   <motion.div
                     className="flex items-center gap-3 p-3 bg-white/10 rounded-lg"
@@ -745,7 +745,7 @@ Please confirm availability.`;
                   initial={{ opacity: 0 }}
                   whileInView={{ opacity: 1 }}
                   transition={{ duration: 0.6, delay: 0.6 }}
-                  viewport={{ once: false, amount: 0.3 }}
+                  viewport={{ once: true, amount: 0.3 }}
                 >
                   <motion.a
                     href="tel:+917480011800"
@@ -775,7 +775,7 @@ Please confirm availability.`;
             initial={{ opacity: 0, y: 30 }}
             whileInView={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.7, delay: 0.4 }}
-            viewport={{ once: false, amount: 0.3 }}
+            viewport={{ once: true, amount: 0.3 }}
             whileHover={{ borderColor: "rgba(0, 167, 157, 0.6)" }}
           >
             <motion.div
@@ -791,7 +791,7 @@ Please confirm availability.`;
                 initial={{ opacity: 0, y: 10 }}
                 whileInView={{ opacity: 1, y: 0 }}
                 transition={{ duration: 0.5, delay: 0.45 }}
-                viewport={{ once: false, amount: 0.3 }}
+                viewport={{ once: true, amount: 0.3 }}
               >
                 <h4 className="text-primary font-bold text-lg flex items-center gap-2">
                   <MapPin className="w-5 h-5 text-accent" />
@@ -817,7 +817,7 @@ Please confirm availability.`;
                 initial={{ opacity: 0, y: 10 }}
                 whileInView={{ opacity: 1, y: 0 }}
                 transition={{ duration: 0.5, delay: 0.5 }}
-                viewport={{ once: false, amount: 0.3 }}
+                viewport={{ once: true, amount: 0.3 }}
               >
                 <h4 className="text-primary font-bold text-lg flex items-center gap-2">
                   <Phone className="w-5 h-5 text-accent" />
@@ -839,7 +839,7 @@ Please confirm availability.`;
                 initial={{ opacity: 0, y: 10 }}
                 whileInView={{ opacity: 1, y: 0 }}
                 transition={{ duration: 0.5, delay: 0.55 }}
-                viewport={{ once: false, amount: 0.3 }}
+                viewport={{ once: true, amount: 0.3 }}
               >
                 <h4 className="text-primary font-bold text-lg flex items-center gap-2">
                   <MapPin className="w-5 h-5 text-accent" />
@@ -869,7 +869,7 @@ Please confirm availability.`;
             initial={{ opacity: 0, y: 30 }}
             whileInView={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.7 }}
-            viewport={{ once: false, amount: 0.3 }}
+            viewport={{ once: true, amount: 0.3 }}
           >
             <h2 className="text-primary text-2xl sm:text-3xl md:text-4xl font-black mb-3 sm:mb-4 px-2">We Serve These Areas</h2>
             <motion.div
@@ -877,7 +877,7 @@ Please confirm availability.`;
               initial={{ width: 0 }}
               whileInView={{ width: "auto" }}
               transition={{ duration: 0.8, delay: 0.2 }}
-              viewport={{ once: false, amount: 0.3 }}
+              viewport={{ once: true, amount: 0.3 }}
             />
           </motion.div>
 
@@ -901,7 +901,7 @@ Please confirm availability.`;
                 initial={{ opacity: 0, y: 20, scale: 0.95 }}
                 whileInView={{ opacity: 1, y: 0, scale: 1 }}
                 transition={{ duration: 0.5, delay: idx * 0.08, type: "spring", stiffness: 100 }}
-                viewport={{ once: false, amount: 0.3 }}
+                viewport={{ once: true, amount: 0.3 }}
                 whileHover={{ scale: 1.05, y: -5 }}
                 className="p-3 sm:p-4 md:p-5 bg-white border-2 border-accent/30 rounded-lg sm:rounded-xl text-center shadow-sm sm:shadow-md hover:shadow-lg hover:border-accent/60 transition-all group cursor-pointer"
               >
@@ -920,7 +920,7 @@ Please confirm availability.`;
             initial={{ opacity: 0, y: 10 }}
             whileInView={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6, delay: 0.5 }}
-            viewport={{ once: false, amount: 0.3 }}
+            viewport={{ once: true, amount: 0.3 }}
           >
             Don't see your area? <span className="text-accent font-black">Contact us</span> - we may be able to serve you!
           </motion.p>
